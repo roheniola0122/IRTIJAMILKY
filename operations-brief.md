@@ -1,0 +1,9 @@
+# Support operations — redesign brief
+Simulated dataset: 1,000 Q4 2025 tickets; seeded random stage durations. All values are illustrative, not actual operations.
+Baseline: 17.77h mean elapsed stage duration; 80.2% within 24h; 19.5% reworked. Approval is largest average stage (6.60h). Billing and refund average approval times 12.7h and 12.3h respectively; within-24h rates 58.7% and 58.1%.
+Current flow: intake → review → approval → resolution; reworked cases have longer review/approval/resolution durations in this simulation. The model cannot establish employee performance or distinguish waiting from active labor.
+Proposed flow: standardized intake → rules check → routine cases approved via authorized thresholds / exceptions routed to designated reviewer → resolve and audit. Human approval remains necessary for policy exceptions; no payment changes without authorization.
+Alternative scoring (1–5, assumed), weighted speed 35%, control 35%, cost feasibility 30%: staffing only [3,4,2]=3.05; rules plus exception review [5,4,4]=4.35; entirely automated [5,1,3]=3.00. Select targeted workflow pilot.
+Target: 90% resolved within 24h, rework below 15%, no increase in incorrect approvals; compare pilot and control on case mix and priority. Proposed, not measured improvements.
+Critical path: one week map and validate policy, two weeks implement rules, one week test and train, two weeks pilot. Six weeks assuming sequential dependencies. Keep manual fallback and approval log; stop rollout on any material unauthorized refunds. Track approval accuracy and repeat contacts as guardrails.
+Scenario model: if approval time falls 35% holding all else constant, average cycle falls by ~2.31 hours to ~15.46h. This is hypothetical elapsed time, not staffing hours or guaranteed savings. The SLA outcome needs a ticket-level recomputation, not extrapolation from the mean.

@@ -1,0 +1,1001 @@
+ticket_id,category,priority,opened,intake_hours,review_hours,approval_hours,resolution_hours,reworked
+1,Product issue,Standard,2025-10-09,1.28,3.23,1.01,6.63,0
+2,Billing,Standard,2025-10-18,1.42,11.51,10.89,1.51,1
+3,Account access,Standard,2025-10-05,3.4,5.91,12.62,0.84,1
+4,Account access,Standard,2025-12-12,1.15,1.64,0.56,7.78,0
+5,Product issue,Standard,2025-12-08,3.43,1.21,3.26,4.05,0
+6,Product issue,Standard,2025-10-30,1.31,0.86,0.97,6.32,0
+7,Refund,Standard,2025-12-22,1.01,2.78,4.47,4.7,0
+8,Account access,Standard,2025-12-24,0.64,7.11,2.47,3.19,0
+9,Product issue,Standard,2025-10-25,0.5,8.14,1.17,6.25,0
+10,Refund,Standard,2025-10-12,0.87,6.77,6.51,6.98,0
+11,Product issue,Standard,2025-10-06,0.97,4.78,0.8,3.96,0
+12,Billing,Standard,2025-12-23,1.75,7.73,11.67,2.71,0
+13,Billing,Standard,2025-12-15,0.58,2.97,17.39,0.9,0
+14,Refund,Standard,2025-12-10,0.31,2.72,3.47,2.5,0
+15,Refund,Standard,2025-10-31,1.23,15.66,23.2,2.18,1
+16,Billing,Standard,2025-10-25,2.73,6.23,8.4,4.27,0
+17,Refund,Urgent,2025-10-19,0.23,3.74,4.04,1.71,0
+18,Refund,Standard,2025-11-21,1.24,2.53,6.19,2.72,0
+19,Refund,Urgent,2025-11-10,0.7,0.45,4.63,5.39,0
+20,Product issue,Standard,2025-12-24,0.29,6.94,2.58,3.94,0
+21,Product issue,Standard,2025-12-24,1.56,4.23,6.08,2.14,0
+22,Billing,Standard,2025-11-30,3.17,3.19,19.96,1.96,0
+23,Refund,Standard,2025-11-03,1.65,1.15,15.79,8.43,0
+24,Product issue,Standard,2025-10-01,0.22,2.5,3.34,5.59,0
+25,Product issue,Urgent,2025-12-15,1.21,2.55,4.36,4.35,0
+26,Billing,Urgent,2025-11-26,0.53,3.92,3.61,13.37,0
+27,Product issue,Urgent,2025-12-17,0.76,3.14,3.99,9.01,1
+28,Refund,Standard,2025-11-29,0.63,4.4,4.15,0.7,0
+29,Account access,Standard,2025-10-08,0.89,4.57,1.36,10.06,0
+30,Product issue,Standard,2025-11-08,0.97,8.42,3.89,3.81,0
+31,Product issue,Standard,2025-11-06,0.25,0.27,2.24,0.3,0
+32,Billing,Standard,2025-12-07,0.15,3.26,5.46,4.55,0
+33,Product issue,Standard,2025-11-30,1.72,2.44,1.75,7.39,0
+34,Account access,Standard,2025-10-27,1.97,1.65,1.5,2.92,0
+35,Refund,Standard,2025-12-16,2.05,2.03,6.96,3.46,0
+36,Product issue,Standard,2025-11-08,0.21,3.21,0.68,3.4,0
+37,Product issue,Standard,2025-11-03,3.08,4.98,3.45,8.52,0
+38,Account access,Standard,2025-10-06,1.52,4.65,2.92,2.94,0
+39,Account access,Standard,2025-12-10,3.27,1.9,1.3,5.87,0
+40,Account access,Standard,2025-11-03,1.44,13.55,5.86,10.29,1
+41,Account access,Standard,2025-11-26,1.89,2.75,3.54,9.31,0
+42,Account access,Standard,2025-10-19,0.52,3.14,1.45,2.84,0
+43,Billing,Standard,2025-12-21,1.32,4.35,12.5,3.93,0
+44,Billing,Urgent,2025-10-10,0.85,4.17,2.98,6.77,0
+45,Refund,Urgent,2025-12-10,0.52,9.85,25.57,8.36,1
+46,Account access,Standard,2025-11-09,0.31,0.81,1.02,2.64,0
+47,Refund,Standard,2025-10-06,0.95,1.39,4.25,3.0,0
+48,Account access,Urgent,2025-11-28,0.15,7.08,0.29,6.5,0
+49,Billing,Standard,2025-10-13,1.41,4.25,44.1,1.44,0
+50,Billing,Standard,2025-10-24,1.54,7.13,3.78,1.39,1
+51,Product issue,Standard,2025-10-06,0.9,15.37,11.59,2.27,1
+52,Refund,Standard,2025-10-15,0.9,9.03,7.89,2.08,0
+53,Product issue,Standard,2025-10-14,3.21,1.87,1.8,14.31,0
+54,Product issue,Standard,2025-12-05,2.28,8.92,3.68,4.47,0
+55,Product issue,Standard,2025-10-02,4.11,7.62,4.08,4.51,0
+56,Account access,Standard,2025-11-02,1.09,2.3,6.86,10.64,1
+57,Product issue,Standard,2025-12-06,0.12,2.13,3.6,12.53,0
+58,Product issue,Standard,2025-11-01,1.34,5.33,4.63,3.01,0
+59,Refund,Standard,2025-12-22,4.56,4.34,5.48,3.7,0
+60,Account access,Standard,2025-11-08,1.04,3.73,0.92,1.15,0
+61,Account access,Urgent,2025-12-15,0.9,1.18,0.64,7.95,0
+62,Billing,Standard,2025-10-04,0.3,2.21,23.99,8.7,0
+63,Product issue,Urgent,2025-11-28,1.29,0.1,3.54,12.64,0
+64,Product issue,Standard,2025-12-28,0.77,7.92,0.9,7.85,0
+65,Account access,Standard,2025-10-17,0.12,2.3,3.52,3.31,0
+66,Billing,Standard,2025-12-26,0.97,10.46,11.51,0.99,1
+67,Billing,Urgent,2025-11-29,0.72,0.88,7.21,5.39,0
+68,Account access,Standard,2025-11-17,2.6,0.52,1.47,2.04,0
+69,Refund,Standard,2025-12-03,0.82,2.83,7.3,1.5,0
+70,Account access,Urgent,2025-10-11,1.63,0.99,1.56,5.9,0
+71,Product issue,Standard,2025-10-19,0.83,6.35,13.03,3.04,0
+72,Account access,Standard,2025-10-29,1.8,4.32,0.6,2.18,0
+73,Billing,Standard,2025-10-01,2.91,7.87,3.79,4.83,0
+74,Billing,Standard,2025-11-17,1.77,8.25,12.21,3.05,0
+75,Account access,Standard,2025-12-01,3.88,6.56,2.06,6.98,1
+76,Refund,Standard,2025-12-17,0.77,2.15,4.1,5.03,0
+77,Account access,Standard,2025-10-08,1.19,3.54,0.71,2.75,0
+78,Account access,Urgent,2025-12-25,0.19,0.66,1.75,14.09,0
+79,Refund,Standard,2025-12-16,0.99,2.41,7.2,4.42,0
+80,Refund,Standard,2025-11-25,3.76,2.15,10.0,5.11,1
+81,Product issue,Standard,2025-10-23,1.46,1.33,3.98,4.33,0
+82,Refund,Standard,2025-12-20,0.2,2.87,15.97,1.26,0
+83,Billing,Standard,2025-12-15,1.34,3.17,8.04,4.93,0
+84,Product issue,Standard,2025-11-20,0.93,8.06,1.75,4.56,0
+85,Product issue,Standard,2025-12-14,2.98,1.06,2.11,4.09,0
+86,Billing,Urgent,2025-12-10,0.67,6.52,7.9,15.49,0
+87,Account access,Standard,2025-11-02,1.66,1.46,1.06,4.25,0
+88,Refund,Standard,2025-10-22,1.3,3.92,1.83,9.52,1
+89,Account access,Standard,2025-10-04,1.13,4.6,2.06,7.08,0
+90,Billing,Standard,2025-12-22,2.41,1.91,1.75,1.0,0
+91,Billing,Standard,2025-12-16,6.7,3.73,14.49,4.12,0
+92,Account access,Urgent,2025-11-09,1.51,6.57,2.47,5.19,0
+93,Billing,Urgent,2025-11-09,0.68,2.71,6.15,5.16,0
+94,Account access,Standard,2025-11-03,5.45,0.44,10.25,2.45,1
+95,Product issue,Standard,2025-11-05,4.42,5.5,6.9,6.52,1
+96,Billing,Urgent,2025-11-15,0.09,2.93,9.08,0.96,1
+97,Account access,Standard,2025-12-27,1.06,5.47,1.17,5.83,0
+98,Billing,Standard,2025-11-25,1.11,8.16,9.73,0.7,0
+99,Account access,Standard,2025-12-09,3.08,3.18,1.31,2.18,0
+100,Billing,Standard,2025-12-28,1.51,2.26,21.69,1.98,0
+101,Account access,Standard,2025-11-22,3.51,9.23,1.64,11.73,0
+102,Billing,Standard,2025-10-16,0.8,0.3,3.63,3.7,1
+103,Product issue,Urgent,2025-12-15,0.55,6.78,0.89,1.67,1
+104,Refund,Standard,2025-10-27,1.45,1.32,10.12,9.57,1
+105,Account access,Standard,2025-12-09,0.86,6.07,1.01,4.92,0
+106,Refund,Standard,2025-10-22,1.13,1.83,32.31,2.9,0
+107,Refund,Standard,2025-11-01,0.47,7.49,48.56,9.02,1
+108,Product issue,Urgent,2025-12-25,0.25,3.06,1.9,4.91,0
+109,Billing,Standard,2025-10-15,0.4,2.04,3.75,2.49,0
+110,Product issue,Standard,2025-12-09,8.01,6.63,6.78,5.04,0
+111,Billing,Standard,2025-11-01,0.78,4.07,11.59,12.06,0
+112,Account access,Standard,2025-11-27,2.71,0.76,2.01,4.88,0
+113,Billing,Standard,2025-11-02,1.01,3.37,11.34,1.56,0
+114,Billing,Urgent,2025-11-08,0.46,6.01,9.28,1.1,1
+115,Account access,Standard,2025-12-13,0.88,4.07,0.99,1.02,0
+116,Account access,Standard,2025-11-22,1.34,1.52,0.71,4.14,0
+117,Billing,Standard,2025-11-08,1.26,5.0,57.14,6.31,0
+118,Product issue,Urgent,2025-11-24,0.53,3.39,1.19,5.02,0
+119,Account access,Standard,2025-10-29,1.71,9.2,0.83,5.05,0
+120,Product issue,Standard,2025-11-23,2.28,5.81,4.69,5.79,0
+121,Account access,Standard,2025-10-22,1.0,2.74,1.37,1.89,0
+122,Billing,Urgent,2025-12-29,0.84,4.59,16.0,1.51,1
+123,Account access,Standard,2025-12-23,0.98,1.34,3.73,2.73,0
+124,Product issue,Standard,2025-10-05,4.3,4.13,1.78,8.16,0
+125,Product issue,Standard,2025-10-03,1.59,4.94,3.36,3.97,0
+126,Product issue,Standard,2025-10-26,2.54,4.68,7.06,5.98,0
+127,Product issue,Standard,2025-11-14,1.59,1.93,2.75,3.43,0
+128,Billing,Urgent,2025-10-21,0.64,1.49,7.55,1.23,0
+129,Refund,Standard,2025-12-24,1.98,3.44,18.56,5.47,0
+130,Product issue,Urgent,2025-11-12,1.41,0.4,1.33,8.6,0
+131,Refund,Standard,2025-10-02,0.51,4.83,2.75,14.98,0
+132,Account access,Standard,2025-11-21,0.65,3.65,4.12,1.4,0
+133,Billing,Standard,2025-10-31,2.07,10.56,25.35,10.65,1
+134,Product issue,Standard,2025-11-01,0.98,6.4,1.65,6.7,0
+135,Account access,Standard,2025-10-08,1.21,3.74,2.16,0.47,0
+136,Account access,Standard,2025-11-18,2.12,4.37,3.63,9.53,0
+137,Account access,Standard,2025-11-14,1.65,4.54,2.63,8.78,0
+138,Billing,Standard,2025-12-29,0.68,2.66,7.96,4.62,0
+139,Product issue,Standard,2025-11-16,0.49,7.33,1.33,2.46,0
+140,Product issue,Standard,2025-10-30,0.77,5.29,2.92,2.0,0
+141,Product issue,Standard,2025-12-13,0.4,6.33,2.6,1.83,0
+142,Billing,Standard,2025-12-14,0.48,2.43,9.81,1.06,0
+143,Refund,Standard,2025-10-26,5.21,4.67,3.81,9.65,1
+144,Account access,Standard,2025-12-13,4.76,2.66,7.61,8.3,0
+145,Product issue,Urgent,2025-12-09,0.38,3.78,3.23,4.77,1
+146,Refund,Standard,2025-12-20,1.1,9.08,18.88,2.67,0
+147,Product issue,Standard,2025-12-09,1.41,3.23,0.92,2.57,0
+148,Product issue,Urgent,2025-11-25,0.44,1.56,2.02,4.27,1
+149,Account access,Standard,2025-12-29,2.08,1.43,0.47,5.17,0
+150,Refund,Standard,2025-10-15,0.78,2.84,7.0,7.19,0
+151,Account access,Standard,2025-10-21,2.51,6.01,5.57,7.55,0
+152,Billing,Standard,2025-11-24,0.85,6.01,15.78,12.5,0
+153,Billing,Urgent,2025-11-19,0.76,2.71,20.36,1.45,1
+154,Billing,Urgent,2025-12-10,0.84,4.72,27.68,17.75,1
+155,Account access,Standard,2025-10-23,2.29,3.65,3.83,1.2,0
+156,Product issue,Standard,2025-12-14,2.3,4.2,1.15,2.6,0
+157,Billing,Urgent,2025-11-14,0.87,6.93,15.04,5.09,0
+158,Product issue,Standard,2025-12-26,0.05,1.83,3.0,3.74,0
+159,Refund,Standard,2025-12-06,3.06,1.67,8.47,4.17,0
+160,Refund,Standard,2025-10-08,0.57,4.68,21.71,4.1,1
+161,Account access,Standard,2025-10-06,2.19,5.74,3.01,2.56,0
+162,Account access,Standard,2025-12-12,1.31,8.3,0.65,1.0,0
+163,Product issue,Standard,2025-10-08,0.46,6.89,5.59,6.89,1
+164,Account access,Standard,2025-12-23,1.04,6.45,2.8,4.87,0
+165,Product issue,Standard,2025-10-13,0.57,1.06,3.16,6.48,0
+166,Billing,Standard,2025-11-26,2.24,3.81,9.0,6.35,0
+167,Product issue,Standard,2025-10-19,0.96,4.92,1.91,6.12,0
+168,Account access,Urgent,2025-10-12,0.4,3.2,2.11,3.1,0
+169,Product issue,Standard,2025-10-17,0.24,5.67,2.2,0.19,0
+170,Refund,Standard,2025-11-28,0.5,5.08,3.84,1.88,1
+171,Account access,Standard,2025-10-29,1.55,5.86,0.76,0.81,0
+172,Account access,Standard,2025-12-11,1.81,2.39,1.28,1.72,0
+173,Product issue,Standard,2025-11-13,0.36,13.7,5.12,7.74,0
+174,Billing,Standard,2025-10-23,1.64,8.76,5.96,2.0,0
+175,Account access,Standard,2025-12-18,1.06,6.27,1.71,5.41,0
+176,Billing,Standard,2025-11-04,1.76,8.27,19.7,9.31,1
+177,Refund,Standard,2025-12-28,0.78,2.79,20.21,2.34,0
+178,Account access,Standard,2025-11-04,5.49,8.64,0.97,4.61,1
+179,Product issue,Standard,2025-10-19,1.54,5.18,0.95,5.98,0
+180,Product issue,Standard,2025-11-02,2.67,0.71,0.68,12.46,0
+181,Billing,Standard,2025-12-07,2.55,9.62,8.58,5.44,1
+182,Refund,Urgent,2025-10-07,0.29,7.2,7.99,7.98,1
+183,Refund,Standard,2025-10-07,2.1,0.94,7.7,2.57,0
+184,Product issue,Standard,2025-10-22,2.35,1.19,3.54,3.7,0
+185,Billing,Urgent,2025-11-23,0.05,1.57,6.88,5.71,0
+186,Product issue,Standard,2025-10-29,4.43,1.31,1.79,1.05,1
+187,Billing,Urgent,2025-11-12,0.5,11.21,5.76,6.47,1
+188,Product issue,Urgent,2025-12-29,0.62,3.5,1.89,8.95,0
+189,Billing,Standard,2025-12-07,0.62,3.6,7.91,4.94,0
+190,Billing,Standard,2025-11-20,1.78,6.11,5.85,1.52,0
+191,Refund,Standard,2025-11-07,0.61,14.88,3.42,6.1,0
+192,Billing,Standard,2025-10-31,1.08,4.14,13.22,12.82,0
+193,Billing,Urgent,2025-12-06,0.4,2.29,5.21,7.37,0
+194,Billing,Standard,2025-10-04,1.09,0.37,11.82,10.37,0
+195,Billing,Urgent,2025-11-08,0.34,2.64,3.77,1.97,1
+196,Account access,Urgent,2025-10-17,0.2,6.89,0.19,1.65,0
+197,Account access,Urgent,2025-11-25,1.13,1.15,4.51,5.56,0
+198,Billing,Standard,2025-11-12,0.83,1.48,7.55,5.5,0
+199,Product issue,Standard,2025-12-07,1.28,5.4,2.11,9.86,0
+200,Refund,Standard,2025-12-18,2.19,0.54,12.62,2.14,0
+201,Billing,Standard,2025-12-21,4.99,4.05,3.92,5.76,0
+202,Billing,Standard,2025-10-26,0.94,0.59,5.71,1.77,0
+203,Product issue,Standard,2025-12-04,2.48,5.91,4.76,3.04,1
+204,Account access,Standard,2025-10-11,1.78,2.12,5.45,3.18,0
+205,Product issue,Standard,2025-11-12,1.31,4.63,3.3,18.79,0
+206,Product issue,Standard,2025-11-17,0.59,1.17,1.41,2.15,0
+207,Product issue,Urgent,2025-12-20,0.75,3.14,0.71,3.61,0
+208,Billing,Urgent,2025-10-12,0.63,3.59,14.62,5.26,1
+209,Product issue,Standard,2025-11-12,5.62,5.57,0.78,5.15,0
+210,Account access,Standard,2025-11-22,0.68,2.28,0.61,1.31,0
+211,Account access,Urgent,2025-12-20,0.08,0.64,1.73,2.65,0
+212,Billing,Standard,2025-12-02,1.19,8.75,4.88,3.54,0
+213,Billing,Urgent,2025-11-21,1.8,2.31,11.43,0.75,0
+214,Billing,Standard,2025-11-09,2.67,3.52,14.36,6.79,0
+215,Refund,Standard,2025-12-04,2.33,6.69,4.13,0.87,0
+216,Refund,Standard,2025-12-11,0.72,7.62,4.97,2.68,1
+217,Product issue,Standard,2025-11-20,0.64,7.25,2.77,8.82,0
+218,Billing,Standard,2025-12-23,1.26,5.02,14.17,1.28,0
+219,Product issue,Standard,2025-11-13,1.03,1.16,4.67,4.64,0
+220,Account access,Standard,2025-11-11,1.52,0.58,0.88,1.36,0
+221,Account access,Standard,2025-12-28,1.29,3.51,4.02,10.07,0
+222,Product issue,Standard,2025-11-14,1.21,5.86,2.28,3.85,1
+223,Billing,Standard,2025-12-25,1.01,4.74,13.07,9.12,0
+224,Product issue,Standard,2025-11-28,1.58,7.14,2.34,2.55,1
+225,Account access,Standard,2025-11-03,0.66,10.0,1.51,25.54,1
+226,Billing,Urgent,2025-10-25,0.5,4.52,12.64,3.26,1
+227,Billing,Standard,2025-10-12,1.91,5.19,15.02,2.39,0
+228,Product issue,Standard,2025-10-03,0.35,7.12,3.51,3.36,0
+229,Product issue,Standard,2025-10-02,0.51,6.25,1.32,5.49,0
+230,Product issue,Standard,2025-11-29,2.06,5.76,3.24,9.99,0
+231,Product issue,Standard,2025-10-31,2.78,1.99,4.92,2.61,0
+232,Refund,Standard,2025-11-04,1.92,5.2,10.95,6.96,1
+233,Account access,Standard,2025-10-29,3.21,1.23,2.23,3.21,1
+234,Refund,Standard,2025-11-28,2.43,8.46,12.31,5.33,0
+235,Billing,Standard,2025-10-07,1.36,2.27,11.96,4.96,0
+236,Product issue,Standard,2025-12-02,6.33,0.87,5.14,0.85,0
+237,Billing,Standard,2025-12-08,3.07,8.32,3.47,6.88,0
+238,Account access,Standard,2025-12-19,1.15,4.56,1.68,9.53,0
+239,Product issue,Urgent,2025-12-18,0.75,1.71,1.39,1.96,0
+240,Billing,Standard,2025-12-20,1.68,1.53,25.8,2.61,0
+241,Account access,Urgent,2025-10-13,0.24,4.3,2.19,1.36,0
+242,Refund,Standard,2025-11-03,0.56,1.2,16.15,14.23,0
+243,Account access,Standard,2025-12-27,0.61,2.99,4.54,3.48,0
+244,Billing,Standard,2025-12-23,2.8,3.23,4.59,2.27,0
+245,Billing,Urgent,2025-10-31,0.12,5.39,5.7,1.57,0
+246,Refund,Standard,2025-12-26,0.6,0.54,7.6,5.84,0
+247,Refund,Standard,2025-11-12,0.32,4.56,12.38,2.01,0
+248,Account access,Standard,2025-10-21,0.92,3.01,1.2,1.77,0
+249,Billing,Standard,2025-10-29,0.95,3.28,16.75,1.99,1
+250,Billing,Standard,2025-11-27,1.91,4.19,6.01,6.43,0
+251,Billing,Standard,2025-11-03,1.74,4.4,5.58,4.76,1
+252,Account access,Standard,2025-10-30,2.15,4.58,4.03,3.08,0
+253,Account access,Standard,2025-12-24,0.64,0.59,4.83,1.34,0
+254,Billing,Standard,2025-12-12,2.16,7.63,18.79,14.57,0
+255,Account access,Standard,2025-10-16,3.01,3.25,4.74,3.51,0
+256,Product issue,Standard,2025-10-06,2.58,1.98,3.03,1.68,0
+257,Billing,Standard,2025-12-02,0.72,8.88,19.09,0.25,0
+258,Product issue,Standard,2025-10-29,0.74,4.64,0.47,6.56,0
+259,Refund,Urgent,2025-10-16,0.64,3.82,6.17,9.68,0
+260,Product issue,Standard,2025-10-09,0.1,5.88,0.43,2.1,0
+261,Product issue,Standard,2025-10-05,1.09,5.43,1.08,6.7,1
+262,Account access,Standard,2025-12-29,1.93,5.27,0.04,0.57,0
+263,Account access,Standard,2025-10-23,1.32,1.23,5.22,5.24,0
+264,Account access,Standard,2025-11-05,1.59,3.13,4.5,8.82,0
+265,Account access,Standard,2025-12-02,0.49,5.78,2.76,1.47,0
+266,Product issue,Standard,2025-12-05,4.49,1.2,2.21,2.43,0
+267,Billing,Standard,2025-11-30,2.01,3.96,13.77,1.43,1
+268,Billing,Standard,2025-11-28,2.09,9.55,22.98,8.95,0
+269,Product issue,Standard,2025-11-17,1.41,0.86,4.36,10.21,0
+270,Refund,Standard,2025-11-02,3.7,6.23,36.82,8.64,1
+271,Product issue,Standard,2025-11-05,0.61,0.7,3.41,9.46,0
+272,Account access,Urgent,2025-10-05,1.4,3.77,1.73,11.81,0
+273,Product issue,Standard,2025-10-17,0.43,1.12,3.27,0.41,0
+274,Billing,Urgent,2025-12-05,0.33,2.68,21.84,4.19,0
+275,Account access,Standard,2025-11-20,2.43,5.23,0.78,5.46,0
+276,Product issue,Standard,2025-12-11,2.96,1.17,4.13,4.42,0
+277,Refund,Standard,2025-11-09,2.05,2.27,7.01,3.72,0
+278,Billing,Standard,2025-11-17,0.67,4.72,13.3,4.16,0
+279,Refund,Standard,2025-11-10,1.22,0.06,47.8,3.66,1
+280,Product issue,Standard,2025-11-22,0.03,4.3,1.73,5.97,0
+281,Billing,Standard,2025-11-15,1.32,10.19,3.63,4.78,0
+282,Product issue,Urgent,2025-11-24,0.27,1.99,1.42,11.5,0
+283,Account access,Standard,2025-11-14,0.72,5.23,2.65,1.79,0
+284,Account access,Standard,2025-12-04,0.15,14.98,1.8,3.7,1
+285,Account access,Standard,2025-12-23,2.55,4.22,2.34,1.26,0
+286,Product issue,Standard,2025-10-05,0.37,0.2,3.15,2.54,0
+287,Product issue,Standard,2025-11-28,2.64,1.26,2.69,2.62,0
+288,Billing,Standard,2025-10-16,2.53,1.66,14.44,2.16,0
+289,Billing,Urgent,2025-11-16,0.52,3.94,3.44,6.66,0
+290,Account access,Standard,2025-10-12,1.77,5.5,2.43,17.12,0
+291,Billing,Standard,2025-11-09,0.85,0.71,15.91,2.55,0
+292,Billing,Standard,2025-10-24,2.26,6.51,8.25,1.34,1
+293,Account access,Standard,2025-12-20,1.77,3.78,4.6,3.32,0
+294,Product issue,Urgent,2025-11-25,0.24,3.99,1.82,3.9,0
+295,Refund,Standard,2025-10-11,1.43,8.46,23.51,12.61,0
+296,Refund,Standard,2025-11-27,2.29,1.2,5.34,6.27,1
+297,Product issue,Standard,2025-11-20,0.15,4.85,2.26,1.16,0
+298,Account access,Standard,2025-10-24,0.19,5.82,1.04,1.3,0
+299,Product issue,Standard,2025-10-18,1.53,1.78,1.8,3.09,0
+300,Product issue,Standard,2025-11-15,2.21,9.38,2.31,5.48,0
+301,Billing,Standard,2025-12-15,0.19,2.68,3.61,3.22,0
+302,Billing,Standard,2025-11-12,1.19,3.44,10.36,3.89,0
+303,Refund,Standard,2025-11-13,2.93,2.15,3.76,2.99,0
+304,Refund,Standard,2025-10-17,2.28,4.04,8.01,3.55,0
+305,Product issue,Standard,2025-11-13,2.24,5.94,5.38,7.11,0
+306,Account access,Standard,2025-10-03,1.3,3.97,1.43,3.61,0
+307,Refund,Standard,2025-11-12,1.42,0.2,4.8,7.23,0
+308,Product issue,Urgent,2025-12-25,0.26,0.83,0.49,0.93,0
+309,Refund,Standard,2025-12-09,2.68,5.32,14.01,3.13,1
+310,Billing,Standard,2025-11-22,1.09,5.52,13.24,6.35,0
+311,Billing,Standard,2025-10-13,0.82,4.17,7.24,10.46,1
+312,Billing,Urgent,2025-10-26,0.96,3.64,1.65,6.55,1
+313,Billing,Standard,2025-11-23,0.79,0.16,16.87,2.18,0
+314,Product issue,Standard,2025-12-04,0.13,3.33,5.56,4.23,0
+315,Billing,Standard,2025-12-19,1.49,7.3,23.84,9.05,0
+316,Billing,Standard,2025-11-06,1.32,4.51,12.06,1.19,0
+317,Product issue,Standard,2025-12-16,2.33,3.66,11.17,15.06,1
+318,Product issue,Standard,2025-10-02,3.56,3.14,3.5,3.04,1
+319,Account access,Standard,2025-10-12,1.45,3.77,2.58,1.4,0
+320,Product issue,Urgent,2025-12-03,1.36,0.56,1.42,0.95,0
+321,Product issue,Urgent,2025-10-24,0.49,1.05,2.74,0.38,0
+322,Product issue,Standard,2025-12-21,3.41,1.1,2.45,10.68,0
+323,Billing,Standard,2025-12-03,2.56,9.76,22.49,2.84,1
+324,Product issue,Standard,2025-11-10,1.45,1.0,1.31,1.66,0
+325,Billing,Standard,2025-12-27,3.55,1.71,11.09,6.14,0
+326,Product issue,Standard,2025-11-14,1.21,1.95,2.31,0.27,0
+327,Refund,Standard,2025-11-22,1.74,2.01,18.94,5.0,1
+328,Account access,Standard,2025-12-02,0.24,3.08,1.6,7.71,0
+329,Refund,Standard,2025-11-27,1.59,2.01,26.8,4.01,0
+330,Billing,Standard,2025-10-01,1.69,1.34,22.89,4.08,0
+331,Refund,Urgent,2025-12-18,0.51,3.24,2.81,2.64,0
+332,Refund,Standard,2025-12-13,0.82,4.38,3.9,3.62,0
+333,Product issue,Standard,2025-10-16,0.42,7.54,0.9,2.55,0
+334,Account access,Urgent,2025-10-14,0.24,1.18,0.89,1.49,0
+335,Refund,Standard,2025-10-28,3.11,4.98,23.81,7.83,1
+336,Account access,Urgent,2025-10-03,1.83,3.99,0.9,1.92,1
+337,Refund,Standard,2025-12-09,0.85,1.06,4.65,1.15,1
+338,Product issue,Standard,2025-10-30,2.43,5.36,4.79,9.5,0
+339,Billing,Standard,2025-11-11,1.82,6.53,28.13,3.53,1
+340,Refund,Standard,2025-12-22,1.97,5.84,10.56,12.42,1
+341,Account access,Standard,2025-12-19,0.42,3.74,2.07,10.33,0
+342,Refund,Standard,2025-11-10,3.78,4.57,8.22,9.29,0
+343,Product issue,Urgent,2025-10-17,0.39,3.45,1.26,11.81,0
+344,Product issue,Urgent,2025-10-03,1.42,1.59,1.86,10.18,0
+345,Billing,Standard,2025-12-08,0.99,4.38,11.23,7.42,1
+346,Billing,Standard,2025-12-20,3.33,3.54,7.14,0.46,0
+347,Product issue,Standard,2025-10-03,2.09,4.93,0.6,1.96,0
+348,Billing,Standard,2025-12-19,0.76,2.16,6.91,1.41,0
+349,Product issue,Standard,2025-12-15,0.03,4.93,3.34,11.0,1
+350,Product issue,Standard,2025-10-15,5.69,13.49,2.14,3.25,1
+351,Refund,Urgent,2025-12-12,0.3,1.94,6.96,4.44,0
+352,Refund,Urgent,2025-10-10,1.49,11.64,16.53,0.68,1
+353,Product issue,Standard,2025-12-14,3.44,3.01,3.21,11.23,0
+354,Product issue,Standard,2025-11-25,0.45,2.77,1.75,1.06,0
+355,Product issue,Standard,2025-10-20,0.8,4.57,1.93,5.5,0
+356,Account access,Standard,2025-10-12,2.08,1.13,1.66,6.91,0
+357,Billing,Standard,2025-10-16,0.82,3.44,18.03,2.9,0
+358,Refund,Standard,2025-12-29,0.89,8.59,7.73,0.92,1
+359,Product issue,Standard,2025-11-05,1.73,2.12,0.84,2.73,0
+360,Billing,Standard,2025-10-20,0.61,7.49,11.24,2.89,1
+361,Account access,Standard,2025-10-26,1.67,2.7,0.66,5.05,0
+362,Product issue,Standard,2025-12-24,0.46,4.71,1.84,4.1,0
+363,Billing,Standard,2025-12-16,0.64,1.36,2.44,6.01,0
+364,Product issue,Standard,2025-10-23,0.62,3.99,2.06,4.6,0
+365,Product issue,Standard,2025-12-01,3.26,2.8,0.21,0.47,0
+366,Account access,Urgent,2025-10-09,0.39,7.96,4.34,5.03,0
+367,Product issue,Standard,2025-10-29,0.78,2.43,1.74,1.17,0
+368,Product issue,Urgent,2025-11-25,0.21,2.26,1.64,2.36,0
+369,Product issue,Standard,2025-12-02,1.74,10.89,1.53,3.73,0
+370,Billing,Urgent,2025-12-06,1.26,2.08,18.22,10.63,1
+371,Refund,Urgent,2025-11-22,0.21,3.67,6.88,1.32,0
+372,Refund,Standard,2025-11-29,2.27,5.67,3.23,12.14,0
+373,Product issue,Standard,2025-10-13,1.89,2.54,2.12,4.12,0
+374,Product issue,Standard,2025-10-16,2.07,1.54,0.37,9.27,0
+375,Account access,Standard,2025-12-07,3.98,9.07,5.55,7.41,0
+376,Product issue,Standard,2025-12-01,0.57,1.71,1.98,5.22,0
+377,Product issue,Standard,2025-12-07,1.73,2.68,4.55,4.82,1
+378,Billing,Urgent,2025-12-07,1.29,0.87,9.27,3.86,0
+379,Account access,Standard,2025-12-11,0.97,8.63,6.74,3.16,0
+380,Billing,Urgent,2025-10-16,0.81,3.45,7.21,8.66,0
+381,Billing,Standard,2025-11-10,1.14,4.08,4.73,8.13,0
+382,Account access,Urgent,2025-11-04,0.47,3.74,1.78,2.82,0
+383,Product issue,Standard,2025-10-02,1.81,7.4,2.64,7.15,1
+384,Product issue,Standard,2025-10-04,1.08,0.49,4.2,3.51,0
+385,Account access,Standard,2025-11-15,2.78,4.31,2.36,7.43,0
+386,Product issue,Standard,2025-12-02,2.56,3.12,2.71,5.29,0
+387,Product issue,Standard,2025-11-20,0.46,3.25,2.14,10.38,0
+388,Product issue,Urgent,2025-11-23,2.71,2.86,0.23,3.17,0
+389,Account access,Standard,2025-12-14,2.3,3.93,2.73,8.7,1
+390,Product issue,Standard,2025-12-19,0.38,0.51,3.36,5.22,1
+391,Billing,Standard,2025-12-23,0.54,4.8,0.63,1.36,0
+392,Product issue,Urgent,2025-11-23,1.46,1.11,1.29,5.66,0
+393,Account access,Standard,2025-11-11,1.74,4.08,1.08,7.32,0
+394,Account access,Standard,2025-10-27,5.04,4.34,0.53,9.03,1
+395,Refund,Standard,2025-10-05,0.88,4.37,7.09,5.22,0
+396,Billing,Standard,2025-12-04,1.73,4.21,18.32,2.35,0
+397,Billing,Standard,2025-12-11,3.16,4.73,8.4,4.97,1
+398,Account access,Standard,2025-10-16,1.05,3.56,3.24,2.85,0
+399,Account access,Standard,2025-12-14,1.24,2.78,4.1,7.01,0
+400,Account access,Urgent,2025-10-08,2.41,1.75,3.69,6.19,0
+401,Product issue,Standard,2025-11-15,0.59,2.64,5.82,0.17,0
+402,Account access,Standard,2025-10-14,2.3,7.65,2.53,4.42,0
+403,Product issue,Standard,2025-12-03,2.37,7.44,0.95,3.42,0
+404,Billing,Standard,2025-12-04,0.8,3.25,12.44,3.55,0
+405,Product issue,Standard,2025-12-05,2.64,6.53,5.34,6.89,0
+406,Billing,Standard,2025-12-10,1.93,5.55,7.1,7.89,0
+407,Account access,Standard,2025-12-14,0.64,4.06,6.56,0.9,0
+408,Product issue,Standard,2025-11-05,2.87,6.65,0.61,4.18,0
+409,Account access,Standard,2025-11-21,0.54,9.73,1.35,5.65,0
+410,Product issue,Standard,2025-11-22,0.93,12.38,2.16,6.99,0
+411,Billing,Urgent,2025-10-13,0.13,3.18,1.56,4.27,0
+412,Product issue,Standard,2025-10-16,0.67,2.91,2.31,2.69,1
+413,Account access,Urgent,2025-12-28,1.14,3.69,1.29,4.64,0
+414,Product issue,Urgent,2025-11-24,1.02,3.86,4.78,0.87,0
+415,Refund,Standard,2025-12-04,0.94,1.68,4.49,8.64,0
+416,Account access,Standard,2025-12-06,1.25,2.8,0.33,6.1,0
+417,Account access,Urgent,2025-11-29,1.05,7.13,1.08,7.07,1
+418,Billing,Standard,2025-10-21,0.15,6.9,17.88,0.63,1
+419,Refund,Standard,2025-10-03,1.88,0.81,15.3,2.84,0
+420,Account access,Standard,2025-10-04,0.46,2.69,0.99,5.6,0
+421,Billing,Standard,2025-11-02,1.48,3.76,13.27,2.12,0
+422,Account access,Standard,2025-10-13,0.52,1.98,2.21,2.61,0
+423,Billing,Standard,2025-12-02,1.2,1.11,10.37,0.41,0
+424,Account access,Urgent,2025-10-18,0.2,1.54,0.71,4.11,0
+425,Product issue,Standard,2025-10-02,0.39,3.99,4.5,3.41,0
+426,Billing,Standard,2025-11-25,1.62,3.05,8.59,2.94,0
+427,Product issue,Standard,2025-11-21,1.09,5.02,5.14,3.1,0
+428,Product issue,Standard,2025-12-25,2.93,5.56,1.6,10.32,0
+429,Product issue,Urgent,2025-12-25,0.3,1.99,0.25,4.33,0
+430,Account access,Standard,2025-12-02,0.41,7.11,4.12,11.7,0
+431,Product issue,Standard,2025-12-19,2.52,3.06,5.23,1.05,0
+432,Account access,Standard,2025-11-25,0.71,6.34,1.91,4.79,0
+433,Account access,Standard,2025-12-18,3.73,2.55,1.86,1.46,0
+434,Billing,Standard,2025-10-04,4.37,3.81,8.01,2.01,0
+435,Product issue,Standard,2025-10-31,1.47,2.05,1.73,7.78,0
+436,Account access,Urgent,2025-11-06,0.8,0.72,1.33,12.57,1
+437,Refund,Standard,2025-12-13,1.74,0.64,1.17,3.41,0
+438,Product issue,Standard,2025-11-19,2.1,6.79,0.86,8.15,0
+439,Billing,Standard,2025-11-13,0.21,4.8,3.74,1.33,0
+440,Refund,Standard,2025-12-23,0.66,9.09,15.25,3.8,0
+441,Billing,Standard,2025-11-22,2.67,6.08,9.14,8.47,0
+442,Billing,Standard,2025-12-06,2.53,7.95,16.1,1.69,0
+443,Billing,Standard,2025-10-15,0.76,4.16,15.68,2.02,0
+444,Product issue,Standard,2025-11-27,0.77,3.04,8.63,4.42,1
+445,Account access,Standard,2025-12-26,1.16,4.15,2.67,4.43,0
+446,Billing,Standard,2025-10-02,0.24,9.26,15.55,3.27,0
+447,Billing,Urgent,2025-11-22,0.47,5.13,5.8,2.17,1
+448,Product issue,Standard,2025-12-14,1.9,2.17,1.46,1.2,0
+449,Account access,Urgent,2025-11-09,0.39,2.47,0.9,2.09,0
+450,Refund,Standard,2025-12-26,1.57,0.49,8.1,3.4,0
+451,Product issue,Urgent,2025-10-20,0.78,4.37,0.8,2.46,0
+452,Product issue,Standard,2025-11-25,0.99,2.9,4.01,3.14,0
+453,Product issue,Standard,2025-10-27,1.54,8.75,1.63,11.18,0
+454,Account access,Standard,2025-11-11,1.36,8.23,1.85,9.08,0
+455,Refund,Standard,2025-11-28,2.13,7.42,1.71,4.62,0
+456,Billing,Standard,2025-10-04,0.78,1.05,2.34,3.35,0
+457,Product issue,Standard,2025-12-28,1.74,2.08,2.24,1.41,0
+458,Account access,Urgent,2025-10-23,1.09,1.42,2.45,2.09,1
+459,Account access,Urgent,2025-10-28,0.27,1.01,1.0,3.74,0
+460,Refund,Standard,2025-11-18,0.7,2.86,10.68,2.85,0
+461,Refund,Standard,2025-10-15,1.96,3.41,17.12,2.69,0
+462,Billing,Standard,2025-12-20,0.59,2.49,25.63,11.47,0
+463,Refund,Standard,2025-10-23,0.53,2.85,3.21,10.38,0
+464,Account access,Standard,2025-10-30,1.0,1.23,4.61,8.57,0
+465,Refund,Standard,2025-11-15,3.22,1.24,9.11,8.51,0
+466,Product issue,Urgent,2025-10-17,0.22,0.53,1.8,1.38,0
+467,Billing,Standard,2025-12-08,0.35,2.9,17.63,0.88,0
+468,Billing,Standard,2025-12-24,0.34,13.3,5.44,8.26,1
+469,Account access,Standard,2025-11-21,0.65,3.65,0.58,8.31,0
+470,Refund,Standard,2025-12-25,2.82,4.18,8.55,2.87,0
+471,Product issue,Standard,2025-12-17,1.71,7.39,3.47,2.65,0
+472,Refund,Standard,2025-11-25,0.92,6.98,5.36,2.35,0
+473,Product issue,Standard,2025-12-24,1.31,1.09,5.02,9.72,0
+474,Account access,Urgent,2025-10-31,0.2,1.89,0.1,1.21,0
+475,Product issue,Standard,2025-10-15,1.6,5.69,1.11,3.29,0
+476,Product issue,Urgent,2025-12-04,0.12,0.65,1.84,14.04,0
+477,Account access,Standard,2025-11-04,2.56,1.32,4.46,0.63,0
+478,Product issue,Standard,2025-11-12,1.97,2.76,1.98,1.72,0
+479,Product issue,Standard,2025-10-10,2.79,4.91,2.29,2.59,0
+480,Refund,Urgent,2025-11-26,1.26,1.76,3.91,1.06,0
+481,Product issue,Standard,2025-12-17,0.71,8.07,3.08,11.83,0
+482,Product issue,Standard,2025-12-12,1.28,4.66,0.98,0.9,0
+483,Account access,Standard,2025-10-15,0.32,7.85,2.77,1.29,0
+484,Product issue,Standard,2025-10-27,0.11,3.88,4.54,5.53,0
+485,Refund,Standard,2025-11-25,0.99,4.35,9.71,4.57,0
+486,Billing,Standard,2025-11-07,1.25,2.22,19.31,1.66,0
+487,Billing,Standard,2025-10-18,2.59,9.23,14.46,6.11,0
+488,Billing,Urgent,2025-10-18,0.67,3.6,16.85,6.2,0
+489,Product issue,Standard,2025-11-28,1.0,3.28,3.27,5.05,0
+490,Billing,Urgent,2025-10-31,0.45,2.17,8.09,6.89,0
+491,Account access,Standard,2025-12-24,4.72,9.37,3.57,22.12,0
+492,Product issue,Standard,2025-10-27,0.29,0.12,2.57,4.07,0
+493,Account access,Standard,2025-10-18,3.02,3.27,1.48,1.3,0
+494,Account access,Standard,2025-10-17,1.65,2.67,2.04,7.19,0
+495,Billing,Standard,2025-10-15,2.71,4.97,13.82,2.58,0
+496,Account access,Standard,2025-10-11,0.86,2.3,2.3,1.34,0
+497,Product issue,Standard,2025-12-03,0.64,5.84,1.6,7.0,1
+498,Account access,Urgent,2025-12-21,0.77,6.98,2.66,4.98,0
+499,Billing,Standard,2025-11-24,0.62,6.74,26.61,12.48,1
+500,Billing,Urgent,2025-12-01,0.28,7.02,2.93,6.55,0
+501,Billing,Urgent,2025-11-30,0.55,2.25,21.87,3.86,0
+502,Product issue,Standard,2025-10-25,1.64,6.03,2.31,3.42,0
+503,Account access,Standard,2025-11-25,1.87,4.92,2.25,2.69,0
+504,Billing,Urgent,2025-12-19,0.31,2.23,35.8,7.8,1
+505,Product issue,Urgent,2025-11-18,0.44,1.37,1.39,2.14,0
+506,Account access,Urgent,2025-11-20,1.05,2.11,0.88,11.13,0
+507,Product issue,Standard,2025-11-09,1.37,3.08,1.47,6.43,0
+508,Account access,Standard,2025-10-25,2.12,10.0,0.51,7.42,0
+509,Billing,Standard,2025-11-26,1.37,2.21,5.89,5.68,0
+510,Account access,Urgent,2025-10-05,0.45,3.9,2.4,3.5,0
+511,Billing,Standard,2025-10-03,1.23,1.01,3.37,0.44,0
+512,Product issue,Urgent,2025-10-16,1.45,1.98,1.17,4.56,0
+513,Refund,Standard,2025-11-16,2.26,9.0,26.13,3.09,0
+514,Refund,Standard,2025-11-28,0.7,2.51,4.15,4.06,0
+515,Product issue,Standard,2025-12-16,1.88,1.19,2.13,5.47,0
+516,Billing,Standard,2025-10-07,1.28,3.24,3.54,10.16,0
+517,Account access,Standard,2025-10-17,1.74,1.56,2.88,1.52,0
+518,Product issue,Standard,2025-11-23,0.7,2.41,5.43,1.51,0
+519,Product issue,Urgent,2025-10-30,0.67,0.79,6.28,14.56,0
+520,Product issue,Standard,2025-10-04,1.43,6.66,4.99,3.47,0
+521,Billing,Standard,2025-10-07,0.18,0.27,4.7,5.96,0
+522,Product issue,Standard,2025-12-07,0.74,2.57,3.16,1.95,0
+523,Account access,Standard,2025-12-18,0.13,4.78,0.37,3.95,0
+524,Account access,Standard,2025-10-05,1.65,1.72,0.29,3.59,0
+525,Account access,Standard,2025-10-14,1.68,6.11,2.67,3.46,0
+526,Account access,Standard,2025-11-13,2.34,3.64,2.57,4.38,0
+527,Billing,Standard,2025-12-04,0.42,7.32,13.77,6.87,0
+528,Refund,Standard,2025-11-26,1.84,10.29,16.22,4.57,0
+529,Product issue,Standard,2025-11-01,2.72,1.75,2.98,7.77,0
+530,Billing,Urgent,2025-11-07,0.56,2.79,6.22,1.97,0
+531,Account access,Standard,2025-11-24,3.01,3.43,0.62,3.5,0
+532,Account access,Urgent,2025-10-14,1.6,3.2,1.96,4.53,1
+533,Product issue,Urgent,2025-12-02,1.61,7.99,6.46,4.39,0
+534,Product issue,Standard,2025-12-06,1.19,9.82,1.69,8.16,0
+535,Account access,Standard,2025-11-11,0.33,4.56,1.9,5.78,0
+536,Product issue,Standard,2025-11-30,4.67,4.82,3.39,5.79,0
+537,Account access,Standard,2025-12-11,1.51,17.16,2.77,3.1,1
+538,Product issue,Urgent,2025-12-13,0.68,0.33,1.71,6.85,0
+539,Account access,Standard,2025-12-12,0.95,0.81,6.07,3.22,0
+540,Product issue,Standard,2025-12-11,1.74,2.83,2.46,2.68,0
+541,Refund,Standard,2025-11-15,1.71,4.9,5.19,11.86,0
+542,Product issue,Standard,2025-12-07,0.73,5.3,2.38,8.36,0
+543,Refund,Standard,2025-11-05,0.16,10.8,22.65,3.58,1
+544,Billing,Standard,2025-12-23,2.29,1.34,13.3,1.74,1
+545,Account access,Standard,2025-11-07,2.09,3.48,7.25,5.08,1
+546,Product issue,Standard,2025-10-04,2.19,12.4,2.23,0.99,0
+547,Account access,Urgent,2025-12-16,0.22,0.75,2.66,8.5,0
+548,Refund,Standard,2025-12-19,3.8,6.88,23.64,5.89,0
+549,Product issue,Standard,2025-12-13,1.39,1.79,3.59,5.58,0
+550,Account access,Standard,2025-10-02,2.63,2.21,4.24,18.5,0
+551,Billing,Standard,2025-10-27,5.28,4.23,31.35,0.45,1
+552,Account access,Standard,2025-10-01,0.41,1.08,4.52,8.38,0
+553,Billing,Urgent,2025-11-12,0.6,3.25,7.94,9.08,0
+554,Account access,Standard,2025-12-24,4.47,2.23,4.06,2.58,0
+555,Refund,Standard,2025-11-13,0.04,4.62,5.74,0.55,0
+556,Product issue,Standard,2025-11-22,0.78,12.68,3.18,1.4,0
+557,Product issue,Standard,2025-11-28,0.4,2.02,2.88,12.4,0
+558,Product issue,Standard,2025-11-17,0.55,9.13,4.21,5.59,0
+559,Billing,Standard,2025-10-08,1.21,1.65,22.7,0.47,0
+560,Refund,Urgent,2025-10-05,2.65,5.04,23.39,7.49,1
+561,Product issue,Standard,2025-12-09,2.63,8.18,7.02,9.18,1
+562,Billing,Standard,2025-12-04,1.36,5.66,4.6,4.44,0
+563,Product issue,Standard,2025-11-12,1.57,1.65,1.83,11.34,0
+564,Product issue,Standard,2025-12-20,2.83,4.26,1.4,5.08,0
+565,Account access,Standard,2025-10-06,1.15,4.18,1.25,2.24,0
+566,Account access,Standard,2025-12-22,1.73,3.64,2.85,2.17,1
+567,Account access,Urgent,2025-12-29,0.9,3.8,1.34,6.98,0
+568,Account access,Standard,2025-12-28,2.51,16.84,4.06,12.61,1
+569,Product issue,Urgent,2025-11-27,1.98,1.98,0.82,5.91,0
+570,Billing,Standard,2025-11-21,1.15,13.18,24.01,5.42,1
+571,Product issue,Standard,2025-11-22,1.95,3.95,3.25,1.7,0
+572,Billing,Standard,2025-12-24,1.6,4.76,6.96,2.32,0
+573,Refund,Standard,2025-10-30,1.02,19.68,27.12,9.83,1
+574,Account access,Standard,2025-10-09,2.21,1.01,1.62,2.35,0
+575,Account access,Standard,2025-11-30,2.71,3.58,6.76,1.84,1
+576,Billing,Standard,2025-12-14,1.22,8.9,15.3,5.4,1
+577,Product issue,Standard,2025-11-03,1.96,1.5,0.37,1.3,0
+578,Product issue,Standard,2025-12-08,1.94,4.05,2.05,6.55,0
+579,Product issue,Standard,2025-10-31,4.59,7.61,0.71,6.34,0
+580,Product issue,Standard,2025-10-27,1.79,1.58,2.67,11.8,0
+581,Account access,Standard,2025-12-14,3.88,5.16,4.92,4.2,0
+582,Refund,Standard,2025-12-16,0.48,5.33,13.31,4.57,0
+583,Product issue,Standard,2025-12-22,1.24,8.26,1.48,6.88,0
+584,Billing,Standard,2025-11-15,4.83,6.87,7.27,5.72,0
+585,Account access,Urgent,2025-12-22,0.65,1.87,2.71,0.35,0
+586,Refund,Standard,2025-10-22,5.17,0.52,8.52,9.62,1
+587,Billing,Standard,2025-10-07,2.15,7.1,9.03,4.73,0
+588,Product issue,Standard,2025-10-22,2.57,3.32,3.8,2.94,0
+589,Billing,Standard,2025-11-28,0.41,4.82,1.12,3.13,0
+590,Product issue,Standard,2025-12-28,1.73,1.68,1.9,6.7,1
+591,Account access,Standard,2025-12-03,1.34,2.35,0.75,2.05,1
+592,Billing,Urgent,2025-10-11,0.26,0.98,20.71,3.95,0
+593,Product issue,Standard,2025-10-02,1.19,8.73,0.14,2.34,0
+594,Account access,Standard,2025-10-19,0.4,1.56,2.73,8.78,0
+595,Account access,Standard,2025-12-19,1.38,3.31,4.48,10.37,0
+596,Billing,Standard,2025-12-20,2.37,0.73,12.31,1.45,0
+597,Account access,Urgent,2025-12-14,1.73,1.14,1.42,8.12,0
+598,Account access,Urgent,2025-10-02,0.97,0.87,0.88,3.97,0
+599,Product issue,Standard,2025-12-14,1.72,3.08,2.02,1.5,0
+600,Refund,Urgent,2025-12-27,0.87,2.13,5.55,6.19,0
+601,Product issue,Standard,2025-11-07,0.98,4.46,6.4,2.78,0
+602,Account access,Standard,2025-11-12,0.81,11.14,4.01,1.61,1
+603,Account access,Standard,2025-11-23,1.56,9.12,1.93,4.49,0
+604,Account access,Standard,2025-10-15,4.16,1.28,0.34,4.05,0
+605,Account access,Standard,2025-11-23,1.96,0.97,2.39,6.33,0
+606,Refund,Standard,2025-10-26,2.76,0.31,22.92,13.61,0
+607,Account access,Standard,2025-10-27,0.95,5.46,2.41,3.06,0
+608,Billing,Urgent,2025-10-25,1.36,1.01,5.61,9.36,0
+609,Account access,Standard,2025-12-29,0.73,9.71,2.32,12.21,1
+610,Account access,Standard,2025-12-06,2.94,5.31,1.9,3.82,0
+611,Account access,Standard,2025-10-12,1.06,1.91,3.72,4.94,0
+612,Billing,Standard,2025-12-05,1.74,2.08,14.52,11.46,0
+613,Refund,Standard,2025-10-21,0.48,2.43,21.56,3.33,1
+614,Account access,Standard,2025-10-30,2.76,5.08,4.2,4.59,0
+615,Account access,Standard,2025-11-06,3.09,1.65,0.71,0.4,0
+616,Billing,Standard,2025-11-14,3.42,5.11,33.26,1.2,0
+617,Product issue,Standard,2025-10-18,1.2,5.69,1.58,10.03,1
+618,Product issue,Standard,2025-10-01,0.43,5.54,0.57,5.69,0
+619,Refund,Standard,2025-11-17,0.42,7.97,16.08,6.57,1
+620,Account access,Standard,2025-12-11,0.59,2.44,0.97,4.19,0
+621,Product issue,Standard,2025-10-24,0.95,17.77,3.26,5.64,1
+622,Refund,Standard,2025-12-26,3.16,4.97,2.86,2.04,0
+623,Billing,Standard,2025-12-27,1.08,3.94,11.79,4.78,0
+624,Product issue,Standard,2025-11-05,2.33,2.48,1.06,8.32,0
+625,Billing,Standard,2025-12-03,5.53,5.28,13.03,14.08,1
+626,Product issue,Urgent,2025-12-26,0.84,1.95,2.32,1.89,0
+627,Product issue,Urgent,2025-10-28,0.14,5.53,2.38,3.27,0
+628,Account access,Standard,2025-12-27,1.29,0.56,0.75,1.43,0
+629,Account access,Standard,2025-10-18,1.87,7.12,1.62,5.89,0
+630,Product issue,Standard,2025-10-08,1.27,3.54,1.45,9.5,0
+631,Product issue,Standard,2025-12-26,0.85,11.35,1.34,7.24,0
+632,Product issue,Standard,2025-11-30,2.25,4.03,1.35,1.51,0
+633,Product issue,Standard,2025-11-19,1.17,2.0,0.11,4.24,0
+634,Product issue,Standard,2025-10-24,2.3,5.69,0.99,5.72,0
+635,Product issue,Standard,2025-10-21,1.16,1.88,4.71,1.18,0
+636,Product issue,Standard,2025-12-06,1.38,5.4,2.24,13.48,0
+637,Product issue,Standard,2025-12-27,1.89,12.15,4.02,2.97,0
+638,Product issue,Standard,2025-11-24,0.6,2.79,5.98,5.83,0
+639,Product issue,Standard,2025-12-12,0.64,2.44,1.12,4.37,0
+640,Billing,Standard,2025-12-18,2.56,2.5,9.58,6.83,0
+641,Account access,Standard,2025-12-26,1.93,5.43,4.67,1.45,1
+642,Product issue,Urgent,2025-12-06,0.38,2.69,0.91,3.85,0
+643,Billing,Standard,2025-12-25,0.79,5.3,7.17,7.66,0
+644,Product issue,Standard,2025-11-04,2.18,3.28,5.43,7.97,0
+645,Billing,Standard,2025-10-30,2.65,2.42,18.58,14.64,1
+646,Account access,Standard,2025-11-30,1.23,2.23,0.68,5.67,0
+647,Account access,Standard,2025-11-25,0.37,1.16,1.59,6.64,0
+648,Product issue,Standard,2025-11-02,1.84,16.29,1.17,15.66,0
+649,Billing,Standard,2025-10-21,3.61,3.4,0.6,11.59,1
+650,Account access,Standard,2025-10-03,0.92,4.03,4.06,2.94,0
+651,Product issue,Standard,2025-10-15,2.6,1.52,1.96,7.34,0
+652,Account access,Standard,2025-11-02,1.64,2.53,2.61,9.39,1
+653,Product issue,Standard,2025-10-10,2.97,1.66,2.4,1.99,0
+654,Account access,Standard,2025-12-06,1.94,7.94,0.75,7.2,0
+655,Product issue,Standard,2025-12-06,1.2,10.76,5.71,7.77,1
+656,Account access,Standard,2025-11-19,0.56,11.79,4.07,8.76,0
+657,Account access,Standard,2025-10-03,1.96,3.38,2.14,3.94,0
+658,Billing,Standard,2025-11-05,0.82,1.02,6.07,7.35,0
+659,Account access,Urgent,2025-10-29,0.03,3.74,2.84,4.02,0
+660,Refund,Standard,2025-12-26,0.4,6.9,17.59,18.62,1
+661,Product issue,Urgent,2025-10-23,0.38,3.28,1.26,3.91,0
+662,Refund,Standard,2025-10-19,1.16,1.6,5.31,1.48,0
+663,Product issue,Standard,2025-10-10,2.56,1.17,5.99,5.38,0
+664,Refund,Urgent,2025-10-08,0.39,0.85,7.92,14.37,1
+665,Product issue,Standard,2025-10-02,0.17,7.78,1.17,0.54,0
+666,Account access,Standard,2025-12-10,3.5,2.37,0.12,4.32,0
+667,Product issue,Urgent,2025-10-04,1.22,1.89,0.98,4.11,0
+668,Refund,Urgent,2025-11-12,0.34,1.95,13.45,1.98,0
+669,Refund,Urgent,2025-12-17,1.74,6.68,20.17,3.95,1
+670,Billing,Standard,2025-12-28,0.27,19.47,3.92,9.22,0
+671,Billing,Standard,2025-11-26,0.13,19.84,7.32,2.53,1
+672,Billing,Standard,2025-10-04,2.49,3.3,16.95,2.02,1
+673,Billing,Urgent,2025-10-30,1.96,4.88,25.94,9.32,1
+674,Product issue,Standard,2025-11-20,0.62,1.99,2.8,2.74,0
+675,Refund,Urgent,2025-10-02,0.23,2.2,8.75,15.41,0
+676,Product issue,Urgent,2025-10-29,1.32,4.22,1.64,5.96,0
+677,Account access,Standard,2025-11-05,4.48,2.98,3.72,6.08,0
+678,Product issue,Standard,2025-11-02,1.98,6.85,1.57,3.09,0
+679,Product issue,Standard,2025-10-27,1.84,12.02,5.97,3.61,0
+680,Billing,Standard,2025-10-31,2.59,1.49,10.49,6.4,0
+681,Account access,Standard,2025-10-11,2.33,3.74,2.25,9.3,0
+682,Product issue,Standard,2025-10-27,3.81,1.09,4.48,2.82,0
+683,Product issue,Standard,2025-11-14,2.36,4.8,1.08,8.57,0
+684,Account access,Standard,2025-12-29,1.7,3.78,4.11,6.0,0
+685,Billing,Urgent,2025-11-07,1.13,1.81,10.82,3.78,0
+686,Billing,Standard,2025-10-25,0.58,2.82,1.56,1.52,1
+687,Account access,Urgent,2025-12-09,0.63,0.26,2.64,1.55,1
+688,Product issue,Standard,2025-10-20,2.61,2.58,2.83,3.65,0
+689,Billing,Standard,2025-11-23,3.3,10.75,17.9,3.84,1
+690,Refund,Urgent,2025-10-11,0.64,3.16,8.05,3.3,0
+691,Product issue,Standard,2025-11-02,1.39,1.98,0.93,7.35,0
+692,Product issue,Standard,2025-10-30,0.81,3.39,5.0,7.03,0
+693,Product issue,Standard,2025-10-12,0.55,2.47,6.41,10.55,0
+694,Account access,Standard,2025-10-18,0.42,4.12,5.71,20.42,0
+695,Product issue,Standard,2025-10-26,1.01,9.95,5.92,13.38,1
+696,Product issue,Standard,2025-10-01,0.49,1.95,0.9,9.17,0
+697,Account access,Standard,2025-10-11,0.25,0.89,9.64,3.9,0
+698,Account access,Standard,2025-10-26,0.72,6.32,2.71,5.87,0
+699,Billing,Standard,2025-10-03,1.11,1.18,2.83,3.47,0
+700,Product issue,Standard,2025-11-30,2.34,3.86,3.01,9.44,0
+701,Product issue,Standard,2025-11-20,1.54,7.38,2.18,15.75,1
+702,Account access,Standard,2025-12-25,0.57,5.11,3.0,8.68,0
+703,Account access,Standard,2025-12-03,3.85,0.95,5.29,2.35,0
+704,Billing,Standard,2025-11-15,0.67,8.85,3.76,1.04,0
+705,Billing,Standard,2025-11-09,2.78,4.87,5.92,3.11,1
+706,Billing,Standard,2025-10-24,1.31,2.78,17.87,3.11,1
+707,Product issue,Standard,2025-10-24,3.43,3.77,1.91,7.13,0
+708,Billing,Standard,2025-12-01,3.67,7.46,1.46,8.01,1
+709,Refund,Urgent,2025-12-02,0.56,5.91,4.9,14.25,0
+710,Product issue,Standard,2025-12-14,0.35,2.0,11.28,7.43,0
+711,Billing,Standard,2025-11-15,3.46,3.87,20.69,8.35,0
+712,Refund,Standard,2025-11-10,1.23,6.85,41.62,5.07,0
+713,Account access,Standard,2025-10-17,0.94,0.58,2.71,3.49,0
+714,Refund,Standard,2025-12-14,0.46,3.07,5.94,1.49,0
+715,Billing,Urgent,2025-12-28,0.97,3.63,15.77,11.78,0
+716,Refund,Standard,2025-10-03,0.49,3.44,22.98,3.4,0
+717,Product issue,Standard,2025-11-20,1.75,6.48,1.75,5.33,0
+718,Product issue,Standard,2025-12-10,5.91,6.73,2.53,3.15,1
+719,Account access,Standard,2025-10-19,1.18,4.9,2.71,1.51,0
+720,Account access,Standard,2025-11-14,2.0,2.5,0.46,4.16,0
+721,Product issue,Standard,2025-11-14,0.51,7.05,3.7,6.35,0
+722,Account access,Standard,2025-12-15,1.92,6.15,0.78,4.4,0
+723,Refund,Urgent,2025-11-11,1.37,5.78,1.88,3.37,0
+724,Account access,Standard,2025-10-13,1.18,1.56,0.93,2.0,0
+725,Account access,Standard,2025-10-09,0.53,3.57,2.0,9.72,0
+726,Product issue,Standard,2025-10-18,0.47,1.17,0.89,2.9,0
+727,Product issue,Standard,2025-10-11,1.02,4.26,1.3,6.47,0
+728,Refund,Standard,2025-10-07,0.93,4.19,2.92,5.58,0
+729,Product issue,Standard,2025-11-26,1.4,3.95,2.24,6.56,0
+730,Account access,Standard,2025-11-13,0.67,6.57,1.48,7.12,0
+731,Product issue,Standard,2025-10-13,0.32,5.68,0.69,2.78,0
+732,Account access,Standard,2025-11-16,1.59,2.44,2.87,2.73,0
+733,Refund,Standard,2025-10-02,1.82,15.25,33.37,7.98,1
+734,Billing,Standard,2025-12-17,0.32,10.06,16.65,5.2,1
+735,Product issue,Standard,2025-10-18,3.06,11.44,6.38,13.23,1
+736,Billing,Standard,2025-12-24,2.48,12.32,52.07,8.9,1
+737,Billing,Standard,2025-11-18,3.07,3.58,5.73,5.87,0
+738,Product issue,Standard,2025-11-07,0.9,2.89,1.13,8.87,0
+739,Product issue,Standard,2025-10-17,0.68,6.3,0.31,10.39,0
+740,Billing,Urgent,2025-10-21,1.33,2.72,6.06,7.52,0
+741,Billing,Standard,2025-10-26,0.19,5.21,14.0,4.68,0
+742,Billing,Standard,2025-12-15,3.65,5.29,4.66,4.06,0
+743,Refund,Standard,2025-10-30,1.43,14.9,26.51,0.79,1
+744,Product issue,Standard,2025-11-28,1.01,14.2,2.08,3.1,0
+745,Product issue,Standard,2025-10-05,0.43,5.18,3.75,21.67,1
+746,Refund,Standard,2025-12-27,1.13,0.4,17.69,11.55,1
+747,Account access,Standard,2025-10-02,2.08,3.98,4.77,3.93,1
+748,Refund,Standard,2025-12-09,2.35,7.82,7.83,16.67,1
+749,Refund,Standard,2025-12-02,0.11,7.15,6.34,10.45,0
+750,Billing,Standard,2025-12-15,4.59,3.29,11.93,13.46,1
+751,Billing,Standard,2025-12-11,0.8,5.59,22.28,7.9,0
+752,Billing,Standard,2025-11-22,1.06,6.3,15.94,3.79,0
+753,Account access,Standard,2025-12-18,0.45,6.31,0.39,4.86,0
+754,Product issue,Standard,2025-11-02,1.42,10.93,2.15,5.13,0
+755,Product issue,Standard,2025-10-05,1.66,8.31,1.22,4.26,0
+756,Refund,Standard,2025-10-30,5.27,1.6,7.77,6.07,0
+757,Billing,Standard,2025-10-01,3.56,5.43,8.48,5.18,0
+758,Account access,Standard,2025-12-29,0.68,16.65,3.8,2.97,1
+759,Account access,Standard,2025-12-19,0.49,9.3,1.52,6.78,0
+760,Refund,Standard,2025-12-20,2.58,2.42,5.53,5.38,0
+761,Account access,Standard,2025-12-23,0.98,3.44,5.08,5.17,1
+762,Product issue,Standard,2025-10-13,2.59,2.52,1.93,12.88,0
+763,Product issue,Urgent,2025-10-28,0.73,1.47,0.49,3.13,0
+764,Refund,Standard,2025-12-17,2.57,10.6,3.25,4.57,1
+765,Account access,Standard,2025-11-03,1.52,7.86,0.22,9.99,0
+766,Account access,Urgent,2025-11-07,0.32,0.99,1.83,6.1,0
+767,Billing,Standard,2025-10-10,1.74,4.87,11.1,4.47,0
+768,Product issue,Standard,2025-12-05,0.7,6.84,3.15,8.27,0
+769,Billing,Standard,2025-10-13,1.91,2.08,28.78,2.81,0
+770,Billing,Standard,2025-12-14,0.6,1.58,5.61,3.56,0
+771,Product issue,Standard,2025-11-02,3.11,14.69,0.95,3.05,1
+772,Billing,Standard,2025-11-19,0.84,2.45,28.01,2.55,0
+773,Product issue,Standard,2025-10-13,1.54,2.58,0.61,5.65,0
+774,Product issue,Standard,2025-11-09,1.63,7.11,4.64,1.85,1
+775,Refund,Standard,2025-10-22,5.98,4.61,25.04,10.06,1
+776,Product issue,Standard,2025-11-28,0.5,5.06,1.71,2.5,0
+777,Product issue,Standard,2025-12-12,0.76,2.2,0.94,1.46,0
+778,Billing,Standard,2025-11-18,0.35,0.63,3.72,10.4,1
+779,Billing,Standard,2025-10-05,1.32,9.11,7.42,1.57,0
+780,Billing,Standard,2025-12-09,2.09,7.46,10.81,6.13,0
+781,Billing,Standard,2025-11-17,1.13,13.0,28.56,2.47,1
+782,Billing,Urgent,2025-12-17,0.77,0.07,11.84,1.41,1
+783,Product issue,Standard,2025-10-15,5.49,8.44,8.19,4.32,1
+784,Account access,Standard,2025-11-24,2.34,3.54,4.27,2.57,0
+785,Product issue,Urgent,2025-12-23,0.39,0.95,4.28,2.8,0
+786,Billing,Standard,2025-12-25,1.06,3.19,35.23,3.19,1
+787,Refund,Standard,2025-10-31,2.85,3.18,10.63,0.51,0
+788,Product issue,Standard,2025-12-06,0.5,3.48,9.43,5.64,1
+789,Account access,Standard,2025-11-11,0.16,6.06,1.35,1.83,0
+790,Billing,Urgent,2025-11-16,0.92,9.85,13.69,4.8,0
+791,Product issue,Standard,2025-10-10,0.47,0.93,2.39,4.99,0
+792,Billing,Urgent,2025-12-18,1.42,1.48,19.9,1.97,0
+793,Refund,Standard,2025-10-12,0.98,2.84,11.42,3.08,0
+794,Product issue,Urgent,2025-12-12,1.17,2.04,3.8,11.04,0
+795,Billing,Standard,2025-12-18,0.92,1.72,11.96,8.33,1
+796,Account access,Standard,2025-10-03,2.39,7.63,1.71,2.71,0
+797,Refund,Standard,2025-10-23,3.17,4.56,10.99,2.78,0
+798,Product issue,Standard,2025-11-28,0.57,5.97,1.48,6.04,0
+799,Billing,Standard,2025-11-24,0.96,0.84,2.56,3.67,0
+800,Billing,Urgent,2025-10-08,0.43,2.3,2.23,8.1,0
+801,Product issue,Standard,2025-11-01,3.05,9.24,3.32,2.03,1
+802,Account access,Standard,2025-11-26,1.95,2.7,0.44,3.2,0
+803,Refund,Standard,2025-12-18,1.47,2.19,18.67,4.63,0
+804,Billing,Standard,2025-10-12,3.49,3.81,6.23,6.44,0
+805,Product issue,Standard,2025-11-29,1.79,2.62,3.08,2.19,1
+806,Product issue,Standard,2025-11-19,2.26,0.67,1.06,5.37,0
+807,Product issue,Standard,2025-12-28,0.29,7.47,2.1,2.09,0
+808,Refund,Standard,2025-11-16,0.54,4.46,14.35,3.31,0
+809,Account access,Standard,2025-11-10,0.42,1.66,1.58,0.91,0
+810,Product issue,Standard,2025-11-11,3.02,1.77,6.55,3.51,1
+811,Product issue,Standard,2025-11-15,1.45,11.68,3.44,3.42,1
+812,Account access,Standard,2025-12-16,0.48,0.35,4.72,2.36,0
+813,Product issue,Standard,2025-11-27,1.28,7.16,5.64,2.57,0
+814,Account access,Urgent,2025-10-23,1.58,3.21,3.77,2.14,0
+815,Account access,Standard,2025-11-20,2.42,1.7,0.79,5.24,0
+816,Product issue,Standard,2025-12-27,1.57,0.82,1.45,1.03,0
+817,Billing,Standard,2025-12-22,5.92,0.56,12.02,2.49,0
+818,Product issue,Standard,2025-10-14,2.29,3.06,2.64,3.12,0
+819,Product issue,Standard,2025-12-26,1.48,1.96,2.68,4.92,0
+820,Product issue,Standard,2025-12-03,0.95,5.0,3.75,11.91,0
+821,Account access,Standard,2025-12-10,0.44,1.64,1.27,2.42,0
+822,Refund,Urgent,2025-12-21,1.02,4.12,3.7,12.93,0
+823,Billing,Standard,2025-12-13,3.82,9.77,8.51,4.4,0
+824,Product issue,Standard,2025-10-10,1.17,6.74,0.49,5.6,0
+825,Billing,Standard,2025-12-03,2.46,6.17,1.55,1.8,0
+826,Billing,Standard,2025-11-10,0.54,1.12,1.91,6.58,0
+827,Account access,Standard,2025-10-20,0.96,7.12,2.23,0.67,0
+828,Refund,Standard,2025-11-08,0.76,0.9,3.47,7.92,0
+829,Product issue,Urgent,2025-11-07,0.98,1.09,3.0,11.03,1
+830,Billing,Standard,2025-12-06,2.04,1.98,3.27,0.45,0
+831,Account access,Standard,2025-10-06,1.23,3.57,2.85,3.21,0
+832,Product issue,Standard,2025-10-07,1.68,4.35,2.11,2.6,0
+833,Product issue,Standard,2025-11-23,1.28,2.9,2.39,3.51,1
+834,Product issue,Standard,2025-11-08,0.87,4.69,0.29,11.07,0
+835,Refund,Standard,2025-10-22,0.42,1.4,16.63,1.84,0
+836,Billing,Standard,2025-11-11,1.04,5.92,43.52,15.03,1
+837,Product issue,Standard,2025-11-05,1.23,3.11,2.63,6.67,0
+838,Product issue,Urgent,2025-12-02,0.78,2.83,0.66,8.03,1
+839,Billing,Standard,2025-10-03,0.8,4.72,18.05,5.37,0
+840,Account access,Standard,2025-10-14,0.84,4.75,4.11,11.81,0
+841,Refund,Standard,2025-11-04,1.53,2.81,15.25,4.8,0
+842,Product issue,Standard,2025-11-12,0.78,2.45,2.89,3.15,0
+843,Product issue,Standard,2025-10-13,0.85,11.06,3.07,4.49,1
+844,Refund,Standard,2025-12-02,0.83,4.17,4.43,3.0,1
+845,Product issue,Standard,2025-12-20,2.45,2.75,1.1,3.46,0
+846,Billing,Standard,2025-10-31,1.35,2.35,5.28,3.75,0
+847,Billing,Standard,2025-10-16,1.59,1.42,15.47,4.82,0
+848,Refund,Standard,2025-11-03,0.77,9.92,11.9,2.0,0
+849,Product issue,Standard,2025-12-16,0.67,3.37,1.74,5.06,0
+850,Product issue,Standard,2025-12-28,0.19,9.73,3.27,1.91,0
+851,Product issue,Urgent,2025-12-19,1.87,4.63,1.49,10.86,0
+852,Refund,Standard,2025-11-04,1.33,1.71,31.2,5.68,0
+853,Account access,Standard,2025-10-04,2.27,7.48,2.65,3.04,0
+854,Refund,Standard,2025-12-18,1.35,0.68,9.47,2.64,0
+855,Refund,Standard,2025-11-14,1.54,4.67,25.1,4.3,0
+856,Refund,Standard,2025-10-09,1.31,13.94,5.6,1.56,0
+857,Refund,Standard,2025-11-25,2.56,7.13,12.72,12.2,0
+858,Account access,Urgent,2025-11-24,0.57,5.97,1.43,3.85,0
+859,Refund,Standard,2025-12-15,3.96,23.44,53.08,5.6,1
+860,Product issue,Standard,2025-10-06,0.64,0.75,4.04,5.44,0
+861,Refund,Standard,2025-12-05,1.25,3.89,14.06,5.8,1
+862,Product issue,Standard,2025-12-20,1.15,5.37,2.58,4.48,0
+863,Account access,Standard,2025-11-07,1.87,1.35,6.42,1.55,0
+864,Refund,Standard,2025-12-12,0.14,3.12,12.65,4.11,0
+865,Account access,Standard,2025-10-08,2.07,1.1,1.53,3.01,0
+866,Account access,Urgent,2025-10-09,0.35,1.39,1.84,3.84,0
+867,Product issue,Standard,2025-10-01,1.32,1.86,3.97,5.66,0
+868,Billing,Standard,2025-10-29,1.4,15.76,55.77,8.95,1
+869,Product issue,Standard,2025-11-09,0.64,2.14,1.44,1.13,0
+870,Product issue,Standard,2025-12-01,3.24,2.67,0.86,3.18,0
+871,Product issue,Standard,2025-11-29,3.18,3.9,1.94,4.18,0
+872,Product issue,Standard,2025-10-06,4.07,5.76,1.73,5.76,0
+873,Refund,Standard,2025-12-26,0.96,11.15,10.79,8.03,0
+874,Account access,Standard,2025-11-09,2.52,3.65,0.55,2.77,0
+875,Billing,Standard,2025-12-26,1.83,2.91,3.79,3.22,0
+876,Refund,Standard,2025-12-14,4.15,0.75,13.27,2.94,1
+877,Account access,Standard,2025-12-23,1.92,0.86,0.71,1.03,0
+878,Product issue,Standard,2025-10-31,3.59,1.39,5.36,2.92,0
+879,Product issue,Standard,2025-11-18,0.72,12.96,2.45,5.45,0
+880,Product issue,Standard,2025-11-12,1.54,5.62,3.85,11.55,0
+881,Product issue,Standard,2025-12-04,2.0,3.37,1.27,2.8,0
+882,Product issue,Standard,2025-11-22,1.07,4.73,0.89,1.85,0
+883,Billing,Standard,2025-11-15,0.56,6.61,11.17,10.31,1
+884,Product issue,Standard,2025-12-29,2.52,4.82,1.5,16.76,0
+885,Billing,Urgent,2025-10-24,0.74,5.24,3.26,1.3,0
+886,Product issue,Urgent,2025-10-24,1.83,2.18,4.85,3.97,0
+887,Billing,Standard,2025-10-23,0.3,1.67,21.04,1.08,0
+888,Billing,Standard,2025-10-07,3.15,3.58,21.88,5.18,0
+889,Product issue,Standard,2025-11-28,0.81,0.83,0.48,5.5,0
+890,Account access,Standard,2025-10-14,0.73,3.83,1.22,8.99,0
+891,Refund,Standard,2025-10-05,1.94,0.45,2.29,2.72,0
+892,Product issue,Standard,2025-12-26,1.96,4.31,1.21,5.59,0
+893,Billing,Standard,2025-12-27,0.66,1.71,5.39,2.68,0
+894,Product issue,Standard,2025-12-19,0.9,0.76,0.22,5.15,0
+895,Product issue,Standard,2025-12-29,3.55,0.77,1.91,10.52,0
+896,Account access,Standard,2025-10-12,1.22,5.53,0.77,11.63,0
+897,Billing,Urgent,2025-12-21,1.89,2.41,0.39,9.44,0
+898,Account access,Urgent,2025-10-10,1.13,3.16,1.09,3.13,0
+899,Product issue,Standard,2025-11-03,0.82,1.08,2.3,1.87,0
+900,Account access,Standard,2025-10-16,0.47,3.3,7.43,7.16,0
+901,Refund,Standard,2025-12-18,3.23,2.24,9.9,1.04,1
+902,Billing,Standard,2025-11-30,2.69,3.8,2.99,5.28,0
+903,Account access,Standard,2025-10-03,1.1,3.06,0.72,5.26,0
+904,Billing,Standard,2025-12-12,2.36,6.26,0.77,5.32,0
+905,Account access,Urgent,2025-10-11,0.32,2.49,2.18,8.28,0
+906,Product issue,Standard,2025-10-08,3.01,3.5,0.9,3.76,0
+907,Product issue,Standard,2025-12-11,1.47,1.82,4.69,4.14,0
+908,Product issue,Standard,2025-11-26,6.21,2.51,3.77,7.28,0
+909,Account access,Standard,2025-12-14,1.82,0.95,2.36,6.85,0
+910,Product issue,Standard,2025-11-02,2.54,2.85,0.18,0.38,0
+911,Account access,Standard,2025-11-04,3.2,7.03,1.16,6.06,0
+912,Billing,Standard,2025-12-23,0.96,8.81,3.64,15.28,0
+913,Refund,Standard,2025-11-08,3.83,5.64,17.75,5.93,0
+914,Product issue,Standard,2025-12-20,0.73,1.11,1.8,10.28,0
+915,Product issue,Standard,2025-12-05,0.19,5.0,1.28,4.39,0
+916,Account access,Standard,2025-12-18,0.46,12.31,1.19,0.55,0
+917,Account access,Standard,2025-12-07,1.76,3.76,2.16,2.38,1
+918,Refund,Standard,2025-11-21,1.31,3.63,14.76,5.3,1
+919,Account access,Standard,2025-12-12,0.42,2.85,0.42,5.8,0
+920,Billing,Standard,2025-10-29,0.59,3.3,4.08,0.79,0
+921,Account access,Urgent,2025-12-29,0.38,2.36,4.63,2.1,0
+922,Billing,Standard,2025-10-24,2.42,3.12,34.84,4.98,1
+923,Product issue,Standard,2025-12-23,0.52,1.11,2.49,4.86,0
+924,Refund,Standard,2025-10-12,1.8,2.37,2.05,8.17,0
+925,Billing,Standard,2025-12-09,1.16,2.34,2.16,3.53,0
+926,Refund,Standard,2025-12-02,0.72,6.56,12.15,5.82,1
+927,Account access,Standard,2025-11-24,0.44,2.99,4.97,12.12,0
+928,Billing,Standard,2025-12-22,1.84,3.13,3.26,2.22,1
+929,Account access,Standard,2025-10-14,1.51,0.79,1.36,3.07,0
+930,Product issue,Standard,2025-10-11,1.92,2.77,6.72,0.84,0
+931,Refund,Urgent,2025-10-20,2.15,3.37,2.59,2.28,0
+932,Product issue,Urgent,2025-11-05,0.63,0.63,1.74,2.17,1
+933,Billing,Standard,2025-10-18,1.31,4.97,16.67,8.53,0
+934,Product issue,Standard,2025-11-19,0.79,13.04,1.14,0.76,0
+935,Product issue,Standard,2025-10-09,0.36,5.45,0.45,7.43,0
+936,Product issue,Standard,2025-11-17,0.36,5.27,3.85,3.79,0
+937,Product issue,Standard,2025-10-11,0.55,3.82,0.86,9.34,0
+938,Refund,Standard,2025-11-20,3.46,7.74,19.73,8.09,0
+939,Product issue,Standard,2025-12-11,0.49,5.57,6.19,2.31,0
+940,Product issue,Standard,2025-11-22,2.41,1.85,1.86,5.62,0
+941,Billing,Standard,2025-12-05,1.55,5.46,36.76,4.51,1
+942,Billing,Standard,2025-12-08,0.84,15.64,26.87,3.1,0
+943,Account access,Standard,2025-11-07,4.35,22.61,5.27,1.71,1
+944,Product issue,Standard,2025-11-15,3.27,7.45,3.28,1.1,0
+945,Product issue,Standard,2025-10-05,0.59,6.52,2.22,6.0,0
+946,Product issue,Standard,2025-12-01,4.44,4.28,0.9,7.28,1
+947,Product issue,Urgent,2025-12-08,0.79,3.04,1.24,3.51,0
+948,Product issue,Standard,2025-11-09,1.53,4.29,3.81,1.55,0
+949,Account access,Standard,2025-11-10,1.69,4.31,2.74,4.33,0
+950,Product issue,Standard,2025-10-16,6.08,2.04,2.04,1.63,0
+951,Account access,Urgent,2025-11-22,0.43,7.88,2.06,1.49,0
+952,Billing,Standard,2025-10-07,2.2,5.71,28.27,5.57,1
+953,Refund,Standard,2025-12-27,0.16,2.76,9.56,12.33,1
+954,Billing,Standard,2025-10-18,1.63,3.73,23.11,3.01,1
+955,Billing,Urgent,2025-11-27,0.26,3.56,3.46,7.19,0
+956,Product issue,Standard,2025-10-17,1.45,5.66,4.05,7.76,0
+957,Product issue,Urgent,2025-11-19,0.5,6.69,1.94,10.8,1
+958,Product issue,Urgent,2025-10-02,1.84,1.28,2.59,0.94,0
+959,Account access,Standard,2025-11-14,2.14,2.38,2.55,9.75,0
+960,Product issue,Standard,2025-11-14,3.1,3.5,3.47,2.38,0
+961,Refund,Standard,2025-11-16,0.22,15.19,9.12,2.84,0
+962,Billing,Standard,2025-12-14,1.23,0.61,26.41,4.26,0
+963,Account access,Standard,2025-10-09,3.68,6.85,0.47,6.47,0
+964,Product issue,Standard,2025-12-28,4.54,4.97,1.27,4.54,0
+965,Billing,Standard,2025-12-29,2.86,0.61,13.77,6.88,0
+966,Billing,Standard,2025-11-26,2.26,3.1,7.92,2.47,0
+967,Account access,Urgent,2025-10-24,0.32,1.45,0.48,3.81,0
+968,Billing,Urgent,2025-11-23,0.38,0.31,7.93,4.47,1
+969,Account access,Standard,2025-10-27,1.73,7.29,0.11,5.43,0
+970,Product issue,Urgent,2025-10-24,0.72,5.89,2.27,4.65,0
+971,Refund,Urgent,2025-10-21,0.79,4.9,21.74,2.71,0
+972,Product issue,Standard,2025-10-23,0.28,1.94,5.14,5.36,0
+973,Product issue,Standard,2025-11-28,0.72,3.19,1.93,1.43,0
+974,Product issue,Standard,2025-10-14,0.77,4.35,1.63,5.42,0
+975,Refund,Standard,2025-12-22,1.87,9.17,6.59,11.9,1
+976,Refund,Standard,2025-12-09,1.51,2.44,21.21,2.82,0
+977,Billing,Standard,2025-11-25,0.58,3.15,44.28,3.98,1
+978,Refund,Standard,2025-12-03,1.7,1.78,8.2,1.91,0
+979,Product issue,Standard,2025-11-24,0.52,0.27,3.09,8.32,0
+980,Billing,Standard,2025-10-11,2.08,16.4,35.3,0.61,1
+981,Account access,Standard,2025-11-04,0.31,3.5,0.59,3.67,0
+982,Account access,Standard,2025-11-14,1.65,0.33,2.0,4.31,0
+983,Product issue,Standard,2025-11-07,4.31,2.34,0.96,4.35,0
+984,Billing,Standard,2025-10-16,0.32,2.47,3.77,16.75,0
+985,Billing,Standard,2025-12-13,3.07,0.88,1.91,1.5,0
+986,Product issue,Standard,2025-12-08,1.64,9.44,2.67,1.84,0
+987,Billing,Urgent,2025-10-05,2.06,4.7,9.99,8.08,0
+988,Product issue,Standard,2025-11-05,0.53,4.07,3.11,0.19,0
+989,Refund,Standard,2025-10-27,3.62,9.02,11.43,1.6,0
+990,Product issue,Standard,2025-11-22,1.38,2.3,1.05,6.6,0
+991,Billing,Standard,2025-12-26,0.11,3.87,5.96,3.08,0
+992,Billing,Standard,2025-10-07,1.06,2.87,4.51,3.48,0
+993,Account access,Standard,2025-12-19,1.18,4.24,1.24,3.01,0
+994,Billing,Standard,2025-12-23,1.46,16.07,13.5,15.64,1
+995,Product issue,Standard,2025-12-25,1.86,12.3,4.05,8.1,1
+996,Account access,Standard,2025-10-12,0.9,3.08,3.3,3.36,0
+997,Account access,Urgent,2025-11-07,0.7,3.47,0.77,3.49,0
+998,Account access,Standard,2025-12-17,2.02,2.4,6.17,4.06,0
+999,Billing,Standard,2025-10-04,0.32,8.23,26.54,3.92,1
+1000,Billing,Standard,2025-12-03,0.54,1.58,2.38,5.81,0
