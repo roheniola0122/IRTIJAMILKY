@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AutoScope is Irtija Milky's Python and Streamlit used-car analytics dashboard."><title>AutoScope | Irtija Milky</title><link rel="stylesheet" href="styles.css"></head>
+<body><header class="site-header"><a class="brand" href="index.html" aria-label="Irtija Milky portfolio home"><span class="monogram">IM<span>.</span></span><span>Irtija Milky<span class="subbrand">Analytics & product</span></span></a><nav aria-label="Main navigation"><a href="index.html#about">About</a><a href="index.html#work">Projects</a><a href="index.html#skills">Skills</a><a class="nav-download" href="index.html#contact">Contact</a></nav></header>
+<main><article class="detail case-detail">
+<a class="back" href="index.html#work">All projects</a>
+<div class="project-intro">
+<span class="eyebrow">Data analytics · Python · Business intelligence</span>
+<h1>AutoScope: Used Car Market Intelligence</h1>
+<section class="executive-summary" aria-labelledby="summary-title">
+<h2 id="summary-title">Project summary</h2>
+<div class="summary-fields">
+<div><h3>Problem</h3><p>Used-car buyers need a way to compare vehicles beyond sticker price, factoring in age, mileage, brand, and vehicle type.</p></div>
+<div><h3>Approach</h3><p>Use Python and Pandas to clean and sample marketplace listings, then build a Streamlit dashboard with interactive filters, summary metrics, and Matplotlib charts.</p></div>
+<div class="summary-result"><h3>Outcome</h3><p>A working dashboard prototype makes the dataset explorable, compares vehicle segments, and illustrates a rule-based scoring approach for prioritizing listings.</p></div>
+</div>
+<p class="summary-scope"><strong>Project scope:</strong> Earlier personal project using a Kaggle marketplace dataset. The pricing score is an exploratory heuristic, not a validated fair-market valuation model. Original code and screenshots are publicly available.</p>
+</section>
+<div class="tags summary-tags"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>Matplotlib</span><span>Market analysis</span></div>
+<div class="actions"><a class="btn primary" href="https://github.com/Rohan22105/autoscope-car-market-analyzer" target="_blank" rel="noopener noreferrer">View original GitHub project</a><a class="btn secondary" href="https://github.com/Rohan22105/autoscope-car-market-analyzer/blob/main/app.py" target="_blank" rel="noopener noreferrer">View Python source</a></div>
+</div>
+<nav class="case-toc" aria-label="Contents within this project"><h2>In this case study</h2><ol><li><a href="#data">Dataset and preparation</a></li><li><a href="#dashboard">Dashboard and market insights</a></li><li><a href="#visuals">Visual analysis</a></li><li><a href="#evaluation">Model evaluation and next steps</a></li></ol></nav>
+<div class="case-body">
+<section id="data" class="case-section"><h2>Dataset and preparation</h2>
+<p>The application uses used-vehicle marketplace records, including manufacturer, model, price, odometer, model year, fuel, transmission, body type and state. The source code reads a local <code>vehicles.csv</code>, selects relevant fields, renames columns and drops incomplete records.</p>
+<div class="detail-grid">
+<div class="data-panel"><h3>Data quality rules</h3><ul><li>Price greater than $1,000 and less than $150,000.</li><li>Mileage greater than zero and below 300,000.</li><li>Vehicle model year 2000 or newer.</li><li>Reproducible sample of 3,000 cleaned listings using a fixed random seed.</li></ul></div>
+<div class="data-panel"><h3>Technical workflow</h3><ul><li>Pandas for data loading, preparation and calculated metrics.</li><li>Streamlit for sidebar filters, summary cards and sortable records.</li><li>Matplotlib for comparison charts, scatter plots and distributions.</li></ul></div>
+</div>
+</section>
+<section id="dashboard" class="case-section"><h2>Dashboard and market insights</h2>
+<p>Users can filter listings by brand, body type, price, model year and mileage; the dashboard recalculates the overview metrics, presents ranked listings and displays the filtered vehicle table.</p>
+<p>One recorded dashboard view showed the following filtered results:</p>
+<div class="metric-row"><div class="metric-card"><span>Listings</span><strong>853</strong><small>In the displayed filtered view</small></div><div class="metric-card"><span>Average listing price</span><strong>$21,509</strong><small>Asking price, not sale price</small></div><div class="metric-card"><span>Average mileage</span><strong>78,935</strong><small>Miles</small></div><div class="metric-card"><span>Sample size in code</span><strong>3,000</strong><small>Before dashboard filters</small></div></div>
+<figure class="auto-figure"><a href="autoscope-dashboard_overview.png" target="_blank" rel="noopener"><img src="autoscope-dashboard_overview.png" alt="Original AutoScope screenshot showing sidebar vehicle filters, 853 filtered listings, market summary and vehicle records."></a><figcaption>Original Streamlit dashboard screenshot from my public GitHub project. Click to enlarge.</figcaption></figure>
+</section>
+<section id="visuals" class="case-section"><h2>Visual analysis</h2>
+<div class="detail-grid"><div class="data-panel"><h3>Mileage and price</h3><p>The original scatter plot shows a general downward association between mileage and asking price, with substantial variation across vehicles. Mileage alone cannot explain price differences.</p></div><div class="data-panel"><h3>Brand-level comparison</h3><p>The dashboard compares average listing price by brand and lets users examine a selected manufacturer. Differences in age, mileage and model mix can affect these averages.</p></div></div>
+<figure class="auto-figure"><a href="autoscope-graph_overview.png" target="_blank" rel="noopener"><img src="autoscope-graph_overview.png" alt="Original AutoScope scatter plot, brand price bar chart, deal score histogram and status chart."></a><figcaption>Original market visualizations. The 100% underpriced breakdown reflects a limitation of the scoring formula; it is not evidence that every listing is a bargain.</figcaption></figure>
+<figure class="auto-figure"><a href="autoscope-bmw_specific.png" target="_blank" rel="noopener"><img src="autoscope-bmw_specific.png" alt="Original AutoScope screenshot of a BMW-specific filtered dashboard."></a><figcaption>Example of a focused brand-level dashboard view.</figcaption></figure>
+</section>
+<section id="evaluation" class="case-section"><h2>Model evaluation and next steps</h2>
+<div class="data-panel"><h3>What I would improve</h3><p>The prototype's estimated market value starts with the listing price and adds age- and mileage-based adjustments. Consequently, the value difference is driven by age and mileage rather than an independent market benchmark, which can systematically label vehicles as underpriced. Scores and estimated depreciation should therefore be understood as illustrative.</p><p>A stronger next version would estimate a comparable listing price using manufacturer, model, year, mileage and location, test predictions against held-out records, and report intervals or errors rather than unsupported bargain claims. Listing prices are also not necessarily transaction prices.</p></div>
+<p>The source repository contains the Python application and screenshots, but does not include its input CSV. Running it locally requires the original dataset as well as the listed Python dependencies. This portfolio page presents the documented project and screenshots rather than hosting a live Streamlit server.</p>
+<div class="actions"><a class="btn secondary" href="https://github.com/Rohan22105/autoscope-car-market-analyzer" target="_blank" rel="noopener noreferrer">Explore the original repository</a></div>
+</section>
+</div><nav class="case-next" aria-label="More projects"><a class="btn secondary" href="index.html#work">All projects</a><a class="text-link" href="subscription-health.html">Next: Subscription Health &amp; Retention</a></nav>
+</article></main><footer><span>Irtija Milky · UCSC TIM · 2027</span><div class="footer-links"><a href="https://www.linkedin.com/in/irtija-milky-9bb89629b/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/roheniola-code" target="_blank" rel="noopener noreferrer">GitHub</a><a href="index.html#contact">Contact</a></div></footer></body></html>
