@@ -1,6 +1,8 @@
 # Irtija Milky
 
-I’m a Technology & Information Management student at UC Santa Cruz, graduating in June 2027. My interests are data analytics, business operations, product management and finance.
+Hi, I’m Irtija. I’m a fourth-year Technology & Information Management student at UC Santa Cruz, graduating in June 2027. I’m interested in analytics, business operations, product and finance. I previously worked as a business office assistant at UCSC TAPS, where I used Excel, maintained records and assisted visitors.
+
+This repository contains my portfolio and the files behind its projects. AutoScope combines my interest in cars with Python; the other exercises let me explore topics from my coursework.
 
 [Live portfolio](https://roheniola0122.github.io/IRTIJAMILKY/) · [LinkedIn](https://www.linkedin.com/in/irtija-milky-9bb89629b/) · [GitHub profile](https://github.com/roheniola0122)
 
@@ -32,4 +34,4 @@ Expected result: 800. See [analysis.sql](analysis.sql) for the full queries. Alt
 - `results.json`: query results for the website.
 - [Project data and methods](project-files-readme.md): dataset definitions, sources and limitations.
 
-AutoScope was an earlier Python project; its original CSV is not included in the repository. The other projects are AI-assisted independent learning demonstrations, not employer work. The subscription and ticket data are simulated, PathPlan is an unvalidated concept, and the finance scenarios use stated assumptions. The aim is to apply coursework and practice reproducible analysis.
+AutoScope was an earlier Python project; its original CSV is not included in the repository. The other four projects are coursework-inspired practice exercises developed with AI assistance, not employer or client work. The subscription and ticket data are simulated, PathPlan is an unvalidated concept, and the finance scenarios use stated assumptions. The aim is to apply coursework and practice reproducible analysis.
