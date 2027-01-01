@@ -6,7 +6,7 @@ const last=data.mrr_bridge.at(-1);
 const k=n=>'$'+(n/1000).toFixed(1)+'k';
 const bn=n=>'$'+(n/1000).toFixed(1)+'B';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const download=(filename,label)=>'<a class="btn secondary" href="'+filename+'" download>'+label+'</a>';
+const download=(filename,label)=>'<a class="btn secondary" href="project-files/'+filename+'" download>'+label+'</a>';
 const metric=(label,value,sub='')=>'<div class="metric-card"><span>'+label+'</span><strong>'+value+'</strong><small>'+sub+'</small></div>';
 const table=(heads,rows)=>'<div class="table-wrap"><table><thead><tr>'+heads.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 const bars=(rows,max,format,warn='')=>rows.map(([name,val])=>'<div class="bar-row '+(name===warn?'warn':'')+'"><span>'+name+'</span><div class="bar-track"><i class="bar-fill" style="--w:'+Math.max(0,Math.min(100,val/max*100))+'%"></i></div><strong>'+format(val)+'</strong></div>').join('');
