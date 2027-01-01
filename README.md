@@ -1,37 +1,25 @@
 # Irtija Milky
 
-Hi, I’m Irtija. I’m a fourth-year Technology & Information Management student at UC Santa Cruz, graduating in June 2027. I’m interested in analytics, business operations, product and finance. I previously worked as a business office assistant at UCSC TAPS, where I used Excel, maintained records and assisted visitors.
+I'm a senior at UC Santa Cruz studying Technology & Information Management, graduating in June 2027. I'm interested in product management, business operations and using data to make better decisions.
 
-This repository contains my portfolio and the files behind its projects. AutoScope combines my interest in cars with Python; the other exercises let me explore topics from my coursework.
+[Portfolio](https://roheniola0122.github.io/IRTIJAMILKY/) | [LinkedIn](https://www.linkedin.com/in/irtija-milky-9bb89629b/)
 
-[Live portfolio](https://roheniola0122.github.io/IRTIJAMILKY/) · [LinkedIn](https://www.linkedin.com/in/irtija-milky-9bb89629b/) · [GitHub profile](https://github.com/roheniola0122)
+## Selected projects
 
-## Projects — start here
-
-| Project | What it demonstrates | Files to review |
+| Project | What I explored | Details |
 | --- | --- | --- |
-| [AutoScope](https://roheniola0122.github.io/IRTIJAMILKY/autoscope.html) | Python, Pandas, Streamlit, used-car data analysis | [Python project repository](https://github.com/roheniola0122/autoscope-car-market-analyzer) |
-| [Subscription analytics](https://roheniola0122.github.io/IRTIJAMILKY/subscription-health.html) | SQL joins, retention, revenue and customer segmentation | [SQL queries](analysis.sql) · [SQLite database](portfolio.sqlite) · [Customers](customers.csv) · [Subscriptions](monthly_subscriptions.csv) |
-| [PathPlan](https://roheniola0122.github.io/IRTIJAMILKY/pathplan.html) | Requirements, prioritization, MVP design | [Product brief](product-brief.md) · [Prototype](https://roheniola0122.github.io/IRTIJAMILKY/pathplan.html) |
-| [Support workflow](https://roheniola0122.github.io/IRTIJAMILKY/workflow-redesign.html) | Process analysis, bottlenecks, service levels | [Operations brief](operations-brief.md) · [Ticket data](tickets.csv) |
-| [Costco financial analysis](https://roheniola0122.github.io/IRTIJAMILKY/investment-analysis.html) | Financial statements, margins, growth and valuation assumptions | [Financial data](financials.csv) · [Investment brief](investment-brief.md) |
+| AutoScope | Comparing used-car listings by price, mileage, year and brand using Python. | [Dashboard overview](https://roheniola0122.github.io/IRTIJAMILKY/autoscope.html) · [Python code](https://github.com/roheniola0122/autoscope-car-market-analyzer) |
+| PathPlan | Making degree planning easier for students through a prototype and feature prioritization. | [Prototype](https://roheniola0122.github.io/IRTIJAMILKY/pathplan.html) · [Product brief](product-brief.md) |
+| Support workflow | Finding delays in a simulated support process and proposing a simpler workflow. | [Case study](https://roheniola0122.github.io/IRTIJAMILKY/workflow-redesign.html) · [Operations brief](operations-brief.md) |
+| Subscription analytics | Exploring recurring revenue, customer retention and churn with SQL. | [Case study](https://roheniola0122.github.io/IRTIJAMILKY/subscription-health.html) · [Queries](analysis.sql) |
 
-## Run the SQL analysis
+## Exploring the files
 
-1. Download the repository using **Code → Download ZIP**, then extract it.
-2. Open `portfolio.sqlite` in [DB Browser for SQLite](https://sqlitebrowser.org/) and select **Execute SQL**.
-3. Start with this query to see the customer count:
+- Website: `index.html`, `styles.css`, `app.js`, `data.js` and the individual project pages.
+- Analytics: [SQL queries](analysis.sql), [SQLite database](portfolio.sqlite), [customer data](customers.csv) and [subscription data](monthly_subscriptions.csv).
+- Project notes: [data sources and methods](project-files-readme.md), [ticket data](tickets.csv), and [rebuild script](rebuild.py).
+- Additional coursework-inspired exercise: [financial analysis](https://roheniola0122.github.io/IRTIJAMILKY/investment-analysis.html) ([notes](investment-brief.md)).
 
-```sql
-SELECT COUNT(*) AS customer_count FROM customers;
-```
+To try the SQL work, download the repository and open `portfolio.sqlite` in DB Browser for SQLite. Run `SELECT COUNT(*) FROM customers;` to check that the database loads (800 customers). The rest of the queries are in `analysis.sql`.
 
-Expected result: 800. See [analysis.sql](analysis.sql) for the full queries. Alternatively, with SQLite installed, run `sqlite3 portfolio.sqlite < analysis.sql` in the extracted folder. The existing database is ready to query; running [rebuild.py](rebuild.py) is optional and regenerates the data and output files using Python 3.
-
-## Other files
-
-- `index.html`, other HTML pages, styles.css, home.js, app.js and data.js: website and interactive prototypes, not separate analyses.
-- `results.json`: query results for the website.
-- [Project data and methods](project-files-readme.md): dataset definitions, sources and limitations.
-
-AutoScope was an earlier Python project; its original CSV is not included in the repository. The other four projects are coursework-inspired practice exercises developed with AI assistance, not employer or client work. The subscription and ticket data are simulated, PathPlan is an unvalidated concept, and the finance scenarios use stated assumptions. The aim is to apply coursework and practice reproducible analysis.
+These are personal learning projects, not client work. The subscription and support datasets are simulated, PathPlan is a concept prototype, and AutoScope's original dataset is not included. I used AI assistance on the coursework-inspired exercises and am continuing to review and improve the code and analysis.
